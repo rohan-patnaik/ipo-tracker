@@ -588,7 +588,45 @@
    "list_open_pct": -1.47,
    "list_close_pct": -2.57,
    "list_high_pct": 1.39
+  },
+  "foodlink-fb-ipo": {
+   "locked_at": "2026-11-30T14:03+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "2.1% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.00× ≥ 1×"
+    ]
+   ],
+   "warn": "GMP is 81% below its peak of 11.0%",
+   "gmp_at_call": 2.09,
+   "name": "Foodlink F&B Holdings",
+   "slug": "foodlink-fb-ipo",
+   "id": "2493",
+   "board": "mainboard",
+   "close": "2026-11-30",
+   "listing": "2026-12-03",
+   "issue_price": 191.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 2.09,
+   "sub_total": 1.73,
+   "sub_retail": 5.04,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-11-29T19:09+05:30"
+ "updated_at": "2026-11-30T14:03+05:30"
 }
