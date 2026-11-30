@@ -621,12 +621,12 @@
    "anant": "—",
    "call": "SKIP",
    "tracked": true,
-   "gmp_at_close": 2.09,
-   "sub_total": 1.73,
-   "sub_retail": 5.04,
+   "gmp_at_close": 0.52,
+   "sub_total": 3.1,
+   "sub_retail": 7.31,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-11-30T14:03+05:30"
+ "updated_at": "2026-11-30T18:30+05:30"
 }
