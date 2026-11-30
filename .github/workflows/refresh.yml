@@ -45,8 +45,8 @@ jobs:
             git commit -m "results: update track record [skip ci]"
             git pull --rebase --quiet && git push --quiet
           fi
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
