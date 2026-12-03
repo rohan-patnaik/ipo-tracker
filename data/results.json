@@ -663,8 +663,12 @@
    "sub_total": 57.22,
    "sub_retail": 47.12,
    "listed": false,
-   "you": null
+   "you": {
+    "applied": true,
+    "allotted": null,
+    "gain_inr": null
+   }
   }
  },
- "updated_at": "2026-12-03T14:06+05:30"
+ "updated_at": "2026-12-03T14:56+05:30"
 }
