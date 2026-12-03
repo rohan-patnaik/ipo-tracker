@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-19T13:45+05:30",
- "headline": "Two mainboard IPOs this week. Crystal Crop Protection closes Fri 20 Nov and Mahanadi Coalfields (Coal India subsidiary) closes Mon 23 Nov. Anant (18 Nov) rates both 'interesting to watch', not an apply, and both GMPs are around 5%, well under your 15% gate.",
+ "updated_at": "2026-12-03T11:30+05:30",
+ "headline": "Anant's 2 Dec ranking: A for Encube Ethicals, Monomark Engineering and Matangi Rubber; B for Integris Medtech; C for Swara Baby Products. Matangi closes today (Thu 3 Dec), Monomark and Swara on Fri 4, Encube on Mon 7, Integris on Tue 8.",
  "benchmark_note": "Anant never states a fixed GMP cut-off. In his ranking videos, A-category calls have carried about 15% GMP or more (German Green Steel was A at 15–17%), B sat around 6–15%, and C around 5%. Your 15% gate matches his pattern.",
  "ipos": {
   "tonbo-imaging-india-ipo": {
@@ -161,6 +161,71 @@
    ],
    "risk": "High",
    "risk_why": "GMP ~3–5%, under 15%; flat-to-falling recent financials and a ₹2,864 Cr contingent liability."
+  },
+  "encube-ethicals-ipo": {
+   "anant": "A",
+   "anant_updated": "2026-12-02",
+   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+   "anant_said": [
+    "2 Dec ranking video: A category, 'interesting IPO to play'.",
+    "Global leader in topical medicines (creams, gels, patches), ~13.8% market share; revenue ₹351→₹862 Cr in two years; RoNW ~25%; 11 regulatory approvals.",
+    "Negatives: entire ₹2,830 Cr issue is OFS, P/E ~45.7 is not cheap, ~85% output from one Goa plant.",
+    "GMP ~25% (₹150+), steady."
+   ],
+   "risk": "Low",
+   "risk_why": "GMP ~25–28% and steady; profitable, fast-growing; but full OFS at a rich P/E."
+  },
+  "monomark-engineering-ipo": {
+   "anant": "A",
+   "anant_updated": "2026-12-02",
+   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+   "anant_said": [
+    "2 Dec ranking video: A category, small ₹175 Cr all-fresh issue at ₹60–65; GMP ~₹17 (25–26%), consistent.",
+    "Order book ₹1,700 Cr+ (~3× revenue); FY26 profit +42%; clients include Hindustan Zinc / Vedanta group.",
+    "Negatives: top 5 customers = 91% of revenue; ₹25 Cr profit but only ₹8 Cr operating cash flow; ₹120 Cr of proceeds go to working capital.",
+    "Valuation comfortable: P/E ~17 pre-IPO."
+   ],
+   "risk": "Medium",
+   "risk_why": "GMP ~25% and steady, fair P/E; heavy customer concentration and weak cash conversion."
+  },
+  "matangi-rubber-ipo": {
+   "anant": "A",
+   "anant_updated": "2026-12-02",
+   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+   "anant_said": [
+    "2 Dec ranking video: A category, though 'a little below' Encube and Monomark.",
+    "₹125 Cr issue at ₹163–172, P/E ~17; profit up ~5× in two years (₹4 Cr → ₹20 Cr+), revenue CAGR ~24%; diversifying into rubber recycling and solid tyres.",
+    "Negatives: a depreciation accounting change added ₹2.45 Cr to profit; ₹22 Cr profit but only ~₹3 Cr cash flow; borrowings over ₹100 Cr.",
+    "GMP 19–20%; says a lot depends on the anchor book."
+   ],
+   "risk": "Medium",
+   "risk_why": "GMP ~20%, just over the gate; profit growth partly helped by an accounting change, weak cash flow."
+  },
+  "integris-medtech-ipo": {
+   "anant": "B",
+   "anant_updated": "2026-12-02",
+   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+   "anant_said": [
+    "2 Dec ranking video: B category; study deeper and watch the response.",
+    "₹1,100 Cr issue (₹600 Cr fresh) at ₹450–473; 25% share in its segment; sells in 68 countries; fresh money cuts debt.",
+    "Negatives: ₹169 Cr of ₹291 Cr profit is one-off; June-26 quarter profit fell ~84%; depends on 17 recent acquisitions; post-IPO P/E ~32.",
+    "GMP ~9%. Retail quota only 10%."
+   ],
+   "risk": "High",
+   "risk_why": "GMP well under 15%; profit quality questions."
+  },
+  "swara-baby-products-ipo": {
+   "anant": "C",
+   "anant_updated": "2026-12-02",
+   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+   "anant_said": [
+    "2 Dec ranking video: C category.",
+    "₹800 Cr issue; contract maker of baby/adult diapers and hygiene products.",
+    "Falling return ratios, ~78% of revenue from baby diapers, top 10 customers = 80% of revenue; post-IPO P/E ~48 (pre ~28).",
+    "GMP only ~2%."
+   ],
+   "risk": "High",
+   "risk_why": "GMP ~1–2%, C-rated, rich valuation."
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
