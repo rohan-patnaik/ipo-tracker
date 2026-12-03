@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fetch numbers (no YouTube from cloud IPs)
-        run: python fetch.py --numbers || echo "::warning::some sources failed; see the page banner"
+        run: python -u fetch.py --numbers || echo "::warning::some sources failed; see the page banner"
       - name: Update track record
         run: python results.py
       - name: Render page and calendar

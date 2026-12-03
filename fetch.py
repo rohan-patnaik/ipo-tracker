@@ -35,9 +35,16 @@ def _too_slow(*_):
     raise TimeoutError("request took over 45 s")
 
 
+START = time.time()
+BUDGET = 600  # seconds; past this, remaining requests fail fast so the page still publishes what we have
+
+
 def get(url, tries=3):
     """Retry timeouts and network errors: one slow response from Chittorgarh used to fail the whole job."""
     for n in range(tries):
+        if time.time() - START > BUDGET:
+            raise TimeoutError("fetch time budget used up")
+        t0 = time.time()
         try:
             req = urllib.request.Request(url, headers=UA)
             # the socket timeout doesn't fire while a server trickles bytes; cap the whole request too
@@ -46,7 +53,10 @@ def get(url, tries=3):
                 signal.alarm(45)
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
-                    return r.read().decode("utf-8", "ignore")
+                    body = r.read().decode("utf-8", "ignore")
+                if time.time() - t0 > 10:
+                    print(f"slow: {time.time() - t0:.0f} s {url}", flush=True)
+                return body
             finally:
                 if hasattr(signal, "SIGALRM"):
                     signal.alarm(0)
@@ -381,7 +391,8 @@ def main():
     RAW.mkdir(exist_ok=True)
     errors = []
     ipos = calendar_events()
-    for d in ipos.values():
+    # soonest last day first, so a slow source can't starve today's lock
+    for d in sorted(ipos.values(), key=lambda d: d.get("close") or "9"):
         for step in (ipo_details, subscription, gmp):
             try:
                 step(d)
