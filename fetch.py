@@ -9,6 +9,7 @@ import html
 import json
 import re
 import os
+import signal
 import subprocess
 import sys
 import tempfile
@@ -30,13 +31,25 @@ TODAY = dt.datetime.now(IST).date()
 WINDOW_BACK, WINDOW_AHEAD = 6, 21  # days around today an IPO must touch to be tracked
 
 
+def _too_slow(*_):
+    raise TimeoutError("request took over 45 s")
+
+
 def get(url, tries=3):
     """Retry timeouts and network errors: one slow response from Chittorgarh used to fail the whole job."""
     for n in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", "ignore")
+            # the socket timeout doesn't fire while a server trickles bytes; cap the whole request too
+            if hasattr(signal, "SIGALRM"):
+                signal.signal(signal.SIGALRM, _too_slow)
+                signal.alarm(45)
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return r.read().decode("utf-8", "ignore")
+            finally:
+                if hasattr(signal, "SIGALRM"):
+                    signal.alarm(0)
         except urllib.error.HTTPError as e:
             if e.code < 500 or n == tries - 1:
                 raise
