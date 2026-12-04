@@ -624,8 +624,11 @@
    "gmp_at_close": 0.52,
    "sub_total": 3.1,
    "sub_retail": 7.31,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 0.52,
+   "list_close_pct": 0.36,
+   "list_high_pct": 5.76
   },
   "matangi-rubber-ipo": {
    "locked_at": "2026-12-03T14:06+05:30",
@@ -659,7 +662,7 @@
    "anant": "A",
    "call": "APPLY",
    "tracked": true,
-   "gmp_at_close": 23.26,
+   "gmp_at_close": 17.44,
    "sub_total": 218.26,
    "sub_retail": 115.63,
    "listed": false,
@@ -670,5 +673,5 @@
    }
   }
  },
- "updated_at": "2026-12-03T20:45+05:30"
+ "updated_at": "2026-12-04T09:27+05:30"
 }
