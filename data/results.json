@@ -671,7 +671,83 @@
     "allotted": null,
     "gain_inr": null
    }
+  },
+  "monomark-engineering-ipo": {
+   "locked_at": "2026-12-04T14:05+05:30",
+   "why": "Passes all three checks.",
+   "checks": [
+    [
+     "Anant",
+     true,
+     "Rated A"
+    ],
+    [
+     "GMP",
+     true,
+     "27.7% ≥ 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "4.75× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 27.69,
+   "name": "Monomark Engineering (India)",
+   "slug": "monomark-engineering-ipo",
+   "id": "2972",
+   "board": "mainboard",
+   "close": "2026-12-04",
+   "listing": "2026-12-09",
+   "issue_price": 65.0,
+   "anant": "A",
+   "call": "APPLY",
+   "tracked": true,
+   "gmp_at_close": 27.69,
+   "sub_total": 52.39,
+   "sub_retail": 48.67,
+   "listed": false,
+   "you": null
+  },
+  "swara-baby-products-ipo": {
+   "locked_at": "2026-12-04T14:05+05:30",
+   "why": "Fails: Anant, GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated C"
+    ],
+    [
+     "GMP",
+     false,
+     "0.9% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.44× < 1×"
+    ]
+   ],
+   "warn": "GMP is 67% below its peak of 2.7%",
+   "gmp_at_call": 0.9,
+   "name": "Swara Baby Products",
+   "slug": "swara-baby-products-ipo",
+   "id": "3186",
+   "board": "mainboard",
+   "close": "2026-12-04",
+   "listing": "2026-12-09",
+   "issue_price": 111.0,
+   "anant": "C",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 0.9,
+   "sub_total": 0.25,
+   "sub_retail": 0.2,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-04T09:27+05:30"
+ "updated_at": "2026-12-04T14:05+05:30"
 }
