@@ -747,7 +747,45 @@
    "sub_retail": 0.3,
    "listed": false,
    "you": null
+  },
+  "encube-ethicals-ipo": {
+   "locked_at": "2026-12-07T14:05+05:30",
+   "why": "Passes all three checks.",
+   "checks": [
+    [
+     "Anant",
+     true,
+     "Rated A"
+    ],
+    [
+     "GMP",
+     true,
+     "35.0% ≥ 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.59× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 35.01,
+   "name": "Encube Ethicals",
+   "slug": "encube-ethicals-ipo",
+   "id": "3211",
+   "board": "mainboard",
+   "close": "2026-12-07",
+   "listing": "2026-12-10",
+   "issue_price": 657.0,
+   "anant": "A",
+   "call": "APPLY",
+   "tracked": true,
+   "gmp_at_close": 35.01,
+   "sub_total": 6.98,
+   "sub_retail": 2.94,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-04T19:24+05:30"
+ "updated_at": "2026-12-07T14:05+05:30"
 }
