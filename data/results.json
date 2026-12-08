@@ -785,7 +785,121 @@
    "sub_retail": 8.31,
    "listed": false,
    "you": null
+  },
+  "integris-medtech-ipo": {
+   "locked_at": "2026-12-08T14:05+05:30",
+   "why": "Fails: Anant, GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated B"
+    ],
+    [
+     "GMP",
+     false,
+     "1.1% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.01× < 1×"
+    ]
+   ],
+   "warn": "GMP is 89% below its peak of 9.5%",
+   "gmp_at_call": 1.06,
+   "name": "Integris Medtech",
+   "slug": "integris-medtech-ipo",
+   "id": "2774",
+   "board": "mainboard",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "issue_price": 473.0,
+   "anant": "B",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 1.06,
+   "sub_total": 0.32,
+   "sub_retail": 1.06,
+   "listed": false,
+   "you": null
+  },
+  "travelstack-tech-ipo": {
+   "locked_at": "2026-12-08T14:05+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "0.0% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.39× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 0.0,
+   "name": "Travelstack Tech",
+   "slug": "travelstack-tech-ipo",
+   "id": "2811",
+   "board": "mainboard",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "issue_price": 175.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 1.14,
+   "sub_total": 0.28,
+   "sub_retail": 0.31,
+   "listed": false,
+   "you": null
+  },
+  "tmc-transformers-india-ipo": {
+   "locked_at": "2026-12-08T14:05+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "1.2% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.26× < 1×"
+    ]
+   ],
+   "warn": "GMP is 90% below its peak of 12.5%",
+   "gmp_at_call": 1.25,
+   "name": "TMC Transformers (India)",
+   "slug": "tmc-transformers-india-ipo",
+   "id": "3177",
+   "board": "mainboard",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "issue_price": 642.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 1.25,
+   "sub_total": 1.25,
+   "sub_retail": 3.2,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-08T11:16+05:30"
+ "updated_at": "2026-12-08T14:05+05:30"
 }
