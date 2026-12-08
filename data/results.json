@@ -665,12 +665,15 @@
    "gmp_at_close": 17.44,
    "sub_total": 152.78,
    "sub_retail": 115.63,
-   "listed": false,
+   "listed": true,
    "you": {
     "applied": true,
     "allotted": null,
     "gain_inr": null
-   }
+   },
+   "list_open_pct": 0.0,
+   "list_close_pct": 5.0,
+   "list_high_pct": 5.0
   },
   "monomark-engineering-ipo": {
    "locked_at": "2026-12-04T14:05+05:30",
@@ -895,11 +898,11 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 0.78,
-   "sub_total": 1.51,
-   "sub_retail": 3.57,
+   "sub_total": 3.5,
+   "sub_retail": 5.35,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-12-08T19:29+05:30"
+ "updated_at": "2026-12-09T05:13+05:30"
 }
