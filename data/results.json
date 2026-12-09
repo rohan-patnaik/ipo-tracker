@@ -902,7 +902,45 @@
    "sub_retail": 5.35,
    "listed": false,
    "you": null
+  },
+  "gujarat-victory-forging-ipo": {
+   "locked_at": "2026-12-09T14:08+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "0.7% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.74× < 1×"
+    ]
+   ],
+   "warn": "GMP is 95% below its peak of 12.5%",
+   "gmp_at_call": 0.66,
+   "name": "Gujarat Victory Forging",
+   "slug": "gujarat-victory-forging-ipo",
+   "id": "2975",
+   "board": "mainboard",
+   "close": "2026-12-09",
+   "listing": "2026-12-14",
+   "issue_price": 152.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 0.66,
+   "sub_total": 1.59,
+   "sub_retail": 1.47,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-09T11:17+05:30"
+ "updated_at": "2026-12-09T14:08+05:30"
 }
