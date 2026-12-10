@@ -946,7 +946,83 @@
    "sub_retail": 2.61,
    "listed": false,
    "you": null
+  },
+  "milestone-gears-ipo": {
+   "locked_at": "2026-12-10T14:05+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "0.5% < 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.69× < 1×"
+    ]
+   ],
+   "warn": "GMP is 95% below its peak of 9.0%",
+   "gmp_at_call": 0.45,
+   "name": "Milestone Gears",
+   "slug": "milestone-gears-ipo",
+   "id": "2799",
+   "board": "mainboard",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "issue_price": 222.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 0.45,
+   "sub_total": 0.3,
+   "sub_retail": 0.18,
+   "listed": false,
+   "you": null
+  },
+  "mehta-hitech-ipo": {
+   "locked_at": "2026-12-10T14:05+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "7.5% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.64× ≥ 1×"
+    ]
+   ],
+   "warn": "GMP is 40% below its peak of 12.5%",
+   "gmp_at_call": 7.5,
+   "name": "Mehta Hitech Industries",
+   "slug": "mehta-hitech-ipo",
+   "id": "2833",
+   "board": "mainboard",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "issue_price": 240.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 7.5,
+   "sub_total": 14.93,
+   "sub_retail": 11.36,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-10T11:16+05:30"
+ "updated_at": "2026-12-10T14:05+05:30"
 }
