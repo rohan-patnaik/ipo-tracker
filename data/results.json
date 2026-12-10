@@ -710,8 +710,11 @@
    "gmp_at_close": 30.77,
    "sub_total": 97.93,
    "sub_retail": 87.35,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 18.46,
+   "list_close_pct": 24.38,
+   "list_high_pct": 24.38
   },
   "swara-baby-products-ipo": {
    "locked_at": "2026-12-04T14:05+05:30",
@@ -748,8 +751,11 @@
    "gmp_at_close": 0.9,
    "sub_total": 0.62,
    "sub_retail": 0.37,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 0.99,
+   "list_close_pct": -3.36,
+   "list_high_pct": 4.5
   },
   "encube-ethicals-ipo": {
    "locked_at": "2026-12-07T14:05+05:30",
@@ -942,5 +948,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-09T21:31+05:30"
+ "updated_at": "2026-12-10T08:59+05:30"
 }
