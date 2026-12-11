@@ -792,8 +792,11 @@
    "gmp_at_close": 36.38,
    "sub_total": 60.25,
    "sub_retail": 8.31,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 43.84,
+   "list_close_pct": 51.71,
+   "list_high_pct": 56.29
   },
   "integris-medtech-ipo": {
    "locked_at": "2026-12-08T14:05+05:30",
@@ -866,8 +869,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 1.14,
-   "sub_total": 0.96,
-   "sub_retail": 0.81,
+   "sub_total": 0.54,
+   "sub_retail": 0.83,
    "listed": false,
    "you": null
   },
@@ -904,7 +907,7 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 0.78,
-   "sub_total": 3.5,
+   "sub_total": 1.93,
    "sub_retail": 5.35,
    "listed": false,
    "you": null
@@ -1024,5 +1027,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-10T23:18+05:30"
+ "updated_at": "2026-12-11T11:17+05:30"
 }
