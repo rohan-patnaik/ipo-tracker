@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T15:00+05:30",
- "headline": "Anant's 2 Dec ranking: A for Encube Ethicals, Monomark Engineering and Matangi Rubber; B for Integris Medtech; C for Swara Baby Products. Matangi closes today (Thu 3 Dec), Monomark and Swara on Fri 4, Encube on Mon 7, Integris on Tue 8.",
+ "updated_at": "2026-12-11T12:00+05:30",
+ "headline": "Anant's 10 Dec ranking: Lalbaba Engineering #1 but only 'average' (B), Fibe #2 (B), InCred #3 'risky' (C), Veritas last (C). InCred and Veritas close today (Fri 11 Dec); Lalbaba and Fibe on Mon 14; Atomberg and OYO on Tue 15.",
  "benchmark_note": "Anant never states a fixed GMP cut-off. In his ranking videos, A-category calls have carried about 15% GMP or more (German Green Steel was A at 15–17%), B sat around 6–15%, and C around 5%. Your 15% gate matches his pattern.",
  "ipos": {
   "tonbo-imaging-india-ipo": {
@@ -231,6 +231,57 @@
    ],
    "risk": "High",
    "risk_why": "GMP ~1–2%, C-rated, rich valuation."
+  },
+  "lalbaba-engineering-ipo": {
+   "anant": "B",
+   "anant_updated": "2026-12-10",
+   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+   "anant_said": [
+    "10 Dec ranking video: #1 of four, but 'an average IPO, not amazing, not bad'; market expects ~8–10% listing.",
+    "India's largest cold-finished seamless tube maker (85,000 t/yr); ₹967 Cr issue (₹680 Cr fresh) at ₹400–422.",
+    "Free cash flow was negative for two years (positive ₹39 Cr in FY27); valuation looks expensive.",
+    "Would consider it only if QIB, the anchor book and HNI demand come in strong."
+   ],
+   "risk": "Medium",
+   "risk_why": "GMP ~17–19% but Anant calls it average; expensive valuation."
+  },
+  "social-worth-technologies-ipo": {
+   "anant": "B",
+   "anant_updated": "2026-12-10",
+   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+   "anant_said": [
+    "10 Dec ranking video (Fibe): #2 of four; market expects only ~3–5% listing; watch QIB and HNI interest.",
+    "Profit +126% in FY26, +78.5% in H1 FY27; AUM over ₹10,000 Cr; 95% of loans automated; 59% of customers acquired directly.",
+    "Negatives: 99%+ of loans unsecured, mostly personal loans; ₹3,900 Cr of guarantees (contingent liability); NPA-cycle risk."
+   ],
+   "risk": "High",
+   "risk_why": "GMP ~1–4%, unsecured lending book."
+  },
+  "incred-holdings-ipo": {
+   "anant": "C",
+   "anant_updated": "2026-12-10",
+   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+   "anant_said": [
+    "10 Dec ranking video: #3 of four, 'a somewhat risky IPO'; market expects only 2–3% listing.",
+    "₹1,494 Cr issue (₹750 Cr fresh); KKR selling a large stake (debate over whether at an ~18% discount to its cost).",
+    "75% of loans unsecured; 18% are education loans hit by US immigration policy; ₹82 Cr written off; P/B ~1.75 is not cheap.",
+    "Only worth considering if HNIs get excited."
+   ],
+   "risk": "High",
+   "risk_why": "GMP ~1–2%, C-rated, unsecured book and OFS overhang."
+  },
+  "veritas-finance-ipo": {
+   "anant": "C",
+   "anant_updated": "2026-12-10",
+   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+   "anant_said": [
+    "10 Dec ranking video: last (#4) of four; market expects 0–3% listing.",
+    "₹1,184 Cr issue (₹900 Cr fresh) at ₹333–351; secured rural lending, cost of funds falling (9.78% → 8.66%).",
+    "Operating costs ~52% vs peers' 29–37%; rising repayment stress; 42% of loans in Tamil Nadu.",
+    "Too many similar lenders listing the same week."
+   ],
+   "risk": "High",
+   "risk_why": "GMP ~0%, C-rated."
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
