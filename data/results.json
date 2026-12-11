@@ -833,8 +833,11 @@
    "gmp_at_close": 0.85,
    "sub_total": 1.08,
    "sub_retail": 2.0,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 1.48,
+   "list_close_pct": 6.46,
+   "list_high_pct": 11.37
   },
   "travelstack-tech-ipo": {
    "locked_at": "2026-12-08T14:05+05:30",
@@ -871,8 +874,11 @@
    "gmp_at_close": 1.14,
    "sub_total": 0.54,
    "sub_retail": 0.83,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -0.63,
+   "list_close_pct": -3.38,
+   "list_high_pct": -0.06
   },
   "tmc-transformers-india-ipo": {
    "locked_at": "2026-12-08T14:05+05:30",
@@ -909,8 +915,11 @@
    "gmp_at_close": 0.78,
    "sub_total": 1.93,
    "sub_retail": 5.35,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 9.03,
+   "list_close_pct": 19.94,
+   "list_high_pct": 19.94
   },
   "gujarat-victory-forging-ipo": {
    "locked_at": "2026-12-09T14:08+05:30",
@@ -1059,8 +1068,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 1.54,
-   "sub_total": 1.23,
-   "sub_retail": 0.25,
+   "sub_total": 4.5,
+   "sub_retail": 0.91,
    "listed": false,
    "you": null
   },
@@ -1097,11 +1106,11 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 0.85,
-   "sub_total": 0.34,
-   "sub_retail": 0.08,
+   "sub_total": 1.1,
+   "sub_retail": 0.17,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-12-11T14:07+05:30"
+ "updated_at": "2026-12-12T00:36+05:30"
 }
