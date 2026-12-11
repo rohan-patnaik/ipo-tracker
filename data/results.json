@@ -1025,7 +1025,83 @@
    "sub_retail": 35.41,
    "listed": false,
    "you": null
+  },
+  "incred-holdings-ipo": {
+   "locked_at": "2026-12-11T14:07+05:30",
+   "why": "Fails: Anant, GMP.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated C"
+    ],
+    [
+     "GMP",
+     false,
+     "0.0% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "3.64× ≥ 1×"
+    ]
+   ],
+   "warn": "GMP is 50% below its peak of 3.1%",
+   "gmp_at_call": 0.0,
+   "name": "InCred Holdings",
+   "slug": "incred-holdings-ipo",
+   "id": "2797",
+   "board": "mainboard",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "issue_price": 130.0,
+   "anant": "C",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 1.54,
+   "sub_total": 1.23,
+   "sub_retail": 0.25,
+   "listed": false,
+   "you": null
+  },
+  "veritas-finance-ipo": {
+   "locked_at": "2026-12-11T14:07+05:30",
+   "why": "Fails: Anant, GMP.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated C"
+    ],
+    [
+     "GMP",
+     false,
+     "0.0% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.00× ≥ 1×"
+    ]
+   ],
+   "warn": "GMP is 57% below its peak of 2.0%",
+   "gmp_at_call": 0.0,
+   "name": "Veritas Finance",
+   "slug": "veritas-finance-ipo",
+   "id": "2006",
+   "board": "mainboard",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "issue_price": 351.0,
+   "anant": "C",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 0.85,
+   "sub_total": 0.34,
+   "sub_retail": 0.08,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-11T13:31+05:30"
+ "updated_at": "2026-12-11T14:07+05:30"
 }
