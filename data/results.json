@@ -954,7 +954,7 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 5.26,
-   "sub_total": 2.98,
+   "sub_total": 2.09,
    "sub_retail": 2.61,
    "listed": false,
    "you": null
@@ -1112,5 +1112,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-12T00:36+05:30"
+ "updated_at": "2026-12-12T11:32+05:30"
 }
