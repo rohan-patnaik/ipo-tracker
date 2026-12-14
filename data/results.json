@@ -1143,9 +1143,9 @@
    "anant": "B",
    "call": "SKIP",
    "tracked": true,
-   "gmp_at_close": 19.43,
-   "sub_total": 1.59,
-   "sub_retail": 1.97,
+   "gmp_at_close": 22.99,
+   "sub_total": 66.16,
+   "sub_retail": 16.92,
    "listed": false,
    "you": null
   },
@@ -1181,12 +1181,12 @@
    "anant": "B",
    "call": "SKIP",
    "tracked": true,
-   "gmp_at_close": 1.12,
-   "sub_total": 0.39,
-   "sub_retail": 0.07,
+   "gmp_at_close": 3.35,
+   "sub_total": 2.85,
+   "sub_retail": 0.61,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-12-14T14:04+05:30"
+ "updated_at": "2026-12-15T00:10+05:30"
 }
