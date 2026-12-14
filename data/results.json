@@ -1110,7 +1110,83 @@
    "sub_retail": 0.17,
    "listed": false,
    "you": null
+  },
+  "lalbaba-engineering-ipo": {
+   "locked_at": "2026-12-14T14:04+05:30",
+   "why": "Fails: Anant, QIB.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated B"
+    ],
+    [
+     "GMP",
+     true,
+     "19.4% ≥ 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.07× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 19.43,
+   "name": "Lalbaba Engineering",
+   "slug": "lalbaba-engineering-ipo",
+   "id": "2660",
+   "board": "mainboard",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "issue_price": 422.0,
+   "anant": "B",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 19.43,
+   "sub_total": 1.59,
+   "sub_retail": 1.97,
+   "listed": false,
+   "you": null
+  },
+  "social-worth-technologies-ipo": {
+   "locked_at": "2026-12-14T14:04+05:30",
+   "why": "Fails: Anant, GMP.",
+   "checks": [
+    [
+     "Anant",
+     false,
+     "Rated B"
+    ],
+    [
+     "GMP",
+     false,
+     "1.1% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.20× ≥ 1×"
+    ]
+   ],
+   "warn": "GMP is 75% below its peak of 4.5%",
+   "gmp_at_call": 1.12,
+   "name": "Social Worth Technologies",
+   "slug": "social-worth-technologies-ipo",
+   "id": "3164",
+   "board": "mainboard",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "issue_price": 179.0,
+   "anant": "B",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 1.12,
+   "sub_total": 0.39,
+   "sub_retail": 0.07,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-12T11:32+05:30"
+ "updated_at": "2026-12-14T14:04+05:30"
 }
