@@ -956,8 +956,11 @@
    "gmp_at_close": 5.26,
    "sub_total": 2.09,
    "sub_retail": 2.61,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 0.0,
+   "list_close_pct": -0.78,
+   "list_high_pct": 5.91
   },
   "milestone-gears-ipo": {
    "locked_at": "2026-12-10T14:05+05:30",
@@ -992,7 +995,7 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 0.45,
-   "sub_total": 1.06,
+   "sub_total": 0.74,
    "sub_retail": 0.34,
    "listed": false,
    "you": null
@@ -1030,7 +1033,7 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": 8.75,
-   "sub_total": 83.03,
+   "sub_total": 58.59,
    "sub_retail": 35.41,
    "listed": false,
    "you": null
@@ -1188,5 +1191,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-15T00:10+05:30"
+ "updated_at": "2026-12-15T13:32+05:30"
 }
