@@ -1189,7 +1189,83 @@
    "sub_retail": 0.61,
    "listed": false,
    "you": null
+  },
+  "atomberg-technologies-ipo": {
+   "locked_at": "2026-12-15T14:04+05:30",
+   "why": "Anant hasn't covered it; GMP and QIB pass.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     true,
+     "42.5% ≥ 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "1.17× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 42.52,
+   "name": "Atomberg Technologies",
+   "slug": "atomberg-technologies-ipo",
+   "id": "3227",
+   "board": "mainboard",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "issue_price": 127.0,
+   "anant": "—",
+   "call": "APPLY",
+   "tracked": true,
+   "gmp_at_close": 42.52,
+   "sub_total": 24.7,
+   "sub_retail": 39.46,
+   "listed": false,
+   "you": null
+  },
+  "oyo-ipo": {
+   "locked_at": "2026-12-15T14:04+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     false,
+     "0.89× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Oravel Stays (OYO)",
+   "slug": "oyo-ipo",
+   "id": "2843",
+   "board": "mainboard",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "issue_price": 13.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 0.88,
+   "sub_retail": 1.48,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-15T13:32+05:30"
+ "updated_at": "2026-12-15T14:04+05:30"
 }
