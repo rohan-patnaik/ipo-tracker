@@ -1079,8 +1079,11 @@
    "gmp_at_close": 1.54,
    "sub_total": 3.15,
    "sub_retail": 0.91,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -0.15,
+   "list_close_pct": 8.53,
+   "list_high_pct": 12.5
   },
   "veritas-finance-ipo": {
    "locked_at": "2026-12-11T14:07+05:30",
@@ -1117,8 +1120,11 @@
    "gmp_at_close": 0.85,
    "sub_total": 0.77,
    "sub_retail": 0.17,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -7.41,
+   "list_close_pct": -10.88,
+   "list_high_pct": -0.85
   },
   "lalbaba-engineering-ipo": {
    "locked_at": "2026-12-14T14:04+05:30",
@@ -1273,5 +1279,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-16T19:30+05:30"
+ "updated_at": "2026-12-17T02:50+05:30"
 }
