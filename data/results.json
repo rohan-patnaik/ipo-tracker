@@ -1272,12 +1272,12 @@
    "anant": "—",
    "call": "SKIP",
    "tracked": true,
-   "gmp_at_close": null,
+   "gmp_at_close": 3.46,
    "sub_total": 1.89,
    "sub_retail": 2.88,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-12-17T15:39+05:30"
+ "updated_at": "2026-12-17T21:22+05:30"
 }
