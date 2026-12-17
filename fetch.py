@@ -158,6 +158,15 @@ def ipo_details(d):
     band = re.findall(r"[\d,.]+", f.get("Price Band", "") or f.get("Issue Price", ""))
     d["price_low"], d["price_high"] = (num(band[0]), num(band[-1])) if band else (None, None)
     d["lot"] = num(f.get("Lot Size"))
+    if not d["price_high"] or not d["lot"]:  # Chittorgarh moved these out of tables (Dec 2026): read the prose instead
+        body = text(page)
+        m = re.search(r"price band at ₹\s*([\d,.]+)\s*to\s*₹\s*([\d,.]+)", body) or \
+            re.search(r"issue price (?:at|of) ₹\s*([\d,.]+)()", body)
+        if m and not d["price_high"]:
+            d["price_low"], d["price_high"] = num(m.group(1)), num(m.group(2) or m.group(1))
+        m = re.search(r"lot size for an application is ([\d,]+) shares", body)
+        if m and not d["lot"]:
+            d["lot"] = num(m.group(1))
     d["issue_size"] = f.get("Total Issue Size", "")
     d["sale_type"] = f.get("Sale Type", "")
     d["fresh"] = f.get("Fresh Issue", "")
