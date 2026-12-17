@@ -301,6 +301,26 @@ def ipowatch_page(name):
     return None
 
 
+def gmpipowatch(d):
+    """gmpipowatch.in: still publishes a per-IPO GMP (often a day or two behind) after IPOWatch and
+    InvestorGain stopped showing GMP in Dec 2026 (SEBI guidance)."""
+    slug = re.sub(r"-ipo$", "", d["slug"])
+    try:
+        page = get(f"https://www.gmpipowatch.in/ipo/{slug}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None  # not listed there (yet)
+        raise
+    m = re.search(r"As of (\d{1,2} [A-Z][a-z]{2} \d{4}), the latest Grey Market Premium \(GMP\) for .{3,80}? IPO is "
+                  r"₹\s*(-?[\d,.]+)[^(]{0,120}\(([+-]?[\d.]+)%", text(page))
+    if not m:
+        return None
+    when = dt.datetime.strptime(m.group(1), "%d %b %Y").strftime("%d-%b")
+    row = {"when": f"{when} (gmpipowatch)", "gmp": num(m.group(2)), "pct": float(m.group(3)), "trend": ""}
+    return {"url": f"https://www.gmpipowatch.in/ipo/{slug}", "latest": row, "history": [row], "all": [row],
+            "source": "gmpipowatch", "as_of": dt.datetime.strptime(m.group(1), "%d %b %Y").date().isoformat()}
+
+
 def match(name, table):
     """Find an entry whose key shares the IPO's first two words (names differ across sites)."""
     norm = lambda s: re.sub(r"[^a-z0-9 ]", " ", s.lower()).split()  # noqa: E731
@@ -431,6 +451,14 @@ def main():
             if not (d.get("gmp") or {}).get("latest"):  # InvestorGain down or empty: IPOWatch's daily GMP takes over
                 d["gmp"] = {**page, "source": "IPOWatch"}
         d["gmp_anant"] = telegram_gmp(tg, d["name"])
+        if not (d.get("gmp") or {}).get("latest"):  # both main sources dark: fall back to gmpipowatch.in
+            try:
+                gw = gmpipowatch(d)
+            except Exception as e:  # noqa: BLE001
+                gw = None
+                errors.append(f"{d['slug']} gmpipowatch: {e}")
+            if gw:
+                d["gmp"] = gw
 
     vids = []
     if not numbers_only:
