@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T12:00+05:30",
- "headline": "Anant's 10 Dec ranking: Lalbaba Engineering #1 but only 'average' (B), Fibe #2 (B), InCred #3 'risky' (C), Veritas last (C). InCred and Veritas close today (Fri 11 Dec); Lalbaba and Fibe on Mon 14; Atomberg and OYO on Tue 15.",
+ "updated_at": "2026-12-17T21:45+05:30",
+ "headline": "GMP sites went dark mid-Dec after new SEBI guidance; the tracker now reads gmpipowatch.in (a day or two behind). Anant (17 Dec) calls Anjali LabTech 'best IPO of the week' (closes Tue 22 Dec). Carlsberg India closes Mon 21 Dec.",
  "benchmark_note": "Anant never states a fixed GMP cut-off. In his ranking videos, A-category calls have carried about 15% GMP or more (German Green Steel was A at 15–17%), B sat around 6–15%, and C around 5%. Your 15% gate matches his pattern.",
  "ipos": {
   "tonbo-imaging-india-ipo": {
@@ -282,6 +282,19 @@
    ],
    "risk": "High",
    "risk_why": "GMP ~0%, C-rated."
+  },
+  "anjali-labtech-ipo": {
+   "anant": "A?",
+   "anant_updated": "2026-12-17",
+   "video": "https://www.youtube.com/watch?v=9fIrHtAxwpA",
+   "anant_said": [
+    "17 Dec review video + Telegram: 'best IPO of the week I feel', 'listing gain expected obviously'; no letter grade.",
+    "Promoters cut the OFS by ~40% before the IPO (confidence signal); revenue +30%, PAT +37% (FY26 vs FY25); assets past ₹1,000 Cr.",
+    "Negatives: margin down from ~39% to ~31%; ₹514 Cr of new machinery while current capacity is under-used; one customer ~30% of revenue.",
+    "Says he can no longer quote GMP 'due to compliance' (new SEBI rule)."
+   ],
+   "risk": "Medium",
+   "risk_why": "Strong demand signals and growth, but customer concentration and falling margins."
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
