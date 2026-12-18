@@ -1161,8 +1161,11 @@
    "gmp_at_close": 22.99,
    "sub_total": 46.31,
    "sub_retail": 16.92,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 25.6,
+   "list_close_pct": 27.9,
+   "list_high_pct": 32.46
   },
   "social-worth-technologies-ipo": {
    "locked_at": "2026-12-14T14:04+05:30",
@@ -1199,8 +1202,11 @@
    "gmp_at_close": 3.35,
    "sub_total": 1.99,
    "sub_retail": 0.61,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -0.59,
+   "list_close_pct": 7.96,
+   "list_high_pct": 8.94
   },
   "atomberg-technologies-ipo": {
    "locked_at": "2026-12-15T14:04+05:30",
@@ -1279,5 +1285,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-17T21:22+05:30"
+ "updated_at": "2026-12-18T11:17+05:30"
 }
