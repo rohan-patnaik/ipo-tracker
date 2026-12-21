@@ -1365,7 +1365,159 @@
    "sub_retail": 1.14,
    "listed": false,
    "you": null
+  },
+  "ujin-pharma-ipo": {
+   "locked_at": "2026-12-21T14:04+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     true,
+     "2.85× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Ujin Pharma",
+   "slug": "ujin-pharma-ipo",
+   "id": "3154",
+   "board": "mainboard",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "issue_price": 153.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 2.0,
+   "sub_retail": 1.0,
+   "listed": false,
+   "you": null
+  },
+  "hotel-polo-towers-ipo": {
+   "locked_at": "2026-12-21T14:04+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     null,
+     "Bidding not open"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Hotel Polo Towers",
+   "slug": "hotel-polo-towers-ipo",
+   "id": "2649",
+   "board": "mainboard",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "issue_price": 268.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 0.09,
+   "sub_retail": 0.07,
+   "listed": false,
+   "you": null
+  },
+  "appl-containers-ipo": {
+   "locked_at": "2026-12-21T14:04+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     false,
+     "2.9% < 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "10.71× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 2.93,
+   "name": "Appl Containers",
+   "slug": "appl-containers-ipo",
+   "id": "2643",
+   "board": "mainboard",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "issue_price": 819.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 2.93,
+   "sub_total": 3.73,
+   "sub_retail": 1.04,
+   "listed": false,
+   "you": null
+  },
+  "carlsberg-india-ipo": {
+   "locked_at": "2026-12-21T14:04+05:30",
+   "why": "Fails: QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     true,
+     "23.5% ≥ 15%"
+    ],
+    [
+     "QIB",
+     false,
+     "0.28× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 23.53,
+   "name": "Carlsberg India",
+   "slug": "carlsberg-india-ipo",
+   "id": "3190",
+   "board": "mainboard",
+   "close": "2026-12-21",
+   "listing": "2026-12-24",
+   "issue_price": 425.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": 23.53,
+   "sub_total": 2.32,
+   "sub_retail": 2.15,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-19T15:44+05:30"
+ "updated_at": "2026-12-21T14:04+05:30"
 }
