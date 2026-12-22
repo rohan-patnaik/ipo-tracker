@@ -207,6 +207,22 @@ def listing_day(tb):
             "open_pct": pct(open_), "close_pct": pct(close)}
 
 
+def ipowatch_subscription(d):
+    slug = d["slug"] if d["slug"].endswith("-ipo") else d["slug"] + "-ipo"
+    try:
+        page = get(f"https://ipowatch.in/{slug}-subscription-status/")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    m = re.search(r"Subscription Status (QIB [\d.,]+x.{0,160}?Total [\d.,]+x) Subscription Status (\d{1,2} [A-Z][a-z]{2} \d{4})", text(page))
+    if not m:
+        return None
+    out = {k.lower(): num(v) for k, v in re.findall(r"(QIB|NII|bNII|sNII|Retail|Total) ([\d.,]+)x", m.group(1))}
+    out["as_of"] = f"{m.group(2)} (ipowatch live)"
+    return out
+
+
 def subscription(d):
     page = get(f"{CG}/ipo_subscription/{d['slug']}/{d['id']}/")
     f = kv(tables(page))
@@ -234,6 +250,12 @@ def subscription(d):
         sub["applications"], sub["rii_offered"] = best["applications"], best["rii_offered"]
         sub.setdefault("snii", best["snii"])
         sub.setdefault("bnii", best["bnii"])
+    try:  # Chittorgarh can lag a day; IPOWatch mirrors the exchanges every ~10 min. Prefer whichever is further along.
+        live = ipowatch_subscription(d)
+    except Exception as e:  # noqa: BLE001
+        live, sub["live_error"] = None, str(e)[:120]
+    if live and (live.get("total") or 0) >= (sub.get("total") or 0):
+        sub.update(live)
     d["subscription"] = sub
     for key, label in (("allotment", "Finalisation of Basis of Allotment"), ("refund", "Initiation of Refunds"),
                        ("demat_credit", "Credit of Shares to Demat Account"), ("listing", "IPO Listing Date"),
