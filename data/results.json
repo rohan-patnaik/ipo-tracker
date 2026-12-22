@@ -1517,7 +1517,48 @@
    "sub_retail": 7.83,
    "listed": false,
    "you": null
+  },
+  "anjali-labtech-ipo": {
+   "locked_at": "2026-12-22T14:13+05:30",
+   "why": "Passes all three checks.",
+   "checks": [
+    [
+     "Anant",
+     true,
+     "Positive, no letter grade"
+    ],
+    [
+     "GMP",
+     true,
+     "55.7% ≥ 15%"
+    ],
+    [
+     "QIB",
+     true,
+     "14.52× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": 55.66,
+   "name": "Anjali Labtech",
+   "slug": "anjali-labtech-ipo",
+   "id": "2786",
+   "board": "mainboard",
+   "close": "2026-12-22",
+   "listing": "2026-12-28",
+   "issue_price": 539.0,
+   "anant": "A?",
+   "call": "APPLY",
+   "tracked": true,
+   "gmp_at_close": 55.66,
+   "sub_total": 30.78,
+   "sub_retail": 17.98,
+   "listed": false,
+   "you": {
+    "applied": true,
+    "allotted": null
+   }
   }
  },
- "updated_at": "2026-12-22T11:19+05:30"
+ "updated_at": "2026-12-22T14:13+05:30"
 }
