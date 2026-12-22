@@ -294,7 +294,11 @@
     "Says he can no longer quote GMP 'due to compliance' (new SEBI rule)."
    ],
    "risk": "Medium",
-   "risk_why": "Strong demand signals and growth, but customer concentration and falling margins."
+   "risk_why": "Strong demand signals and growth, but customer concentration and falling margins.",
+   "you": {
+    "applied": true,
+    "allotted": null
+   }
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
