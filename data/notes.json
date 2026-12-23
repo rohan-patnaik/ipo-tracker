@@ -299,6 +299,13 @@
     "applied": true,
     "allotted": null
    }
+  },
+  "sagar-defence-engineering-ipo": {
+   "anant_said": [
+    "23 Dec Telegram: 'Sagar IPO may get extended by 3 days, also with withdraw option' (no grade; extension with a withdrawal window usually follows a material change or weak demand)."
+   ],
+   "anant_updated": "2026-12-23",
+   "anant": null
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
