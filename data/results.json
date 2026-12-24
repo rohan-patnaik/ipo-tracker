@@ -1325,8 +1325,11 @@
    "gmp_at_close": 13.89,
    "sub_total": 7.47,
    "sub_retail": 6.09,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -1.39,
+   "list_close_pct": 1.93,
+   "list_high_pct": 3.75
   },
   "svatantra-microfin-ipo": {
    "locked_at": "2026-12-18T14:14+05:30",
@@ -1363,8 +1366,11 @@
    "gmp_at_close": 1.82,
    "sub_total": 2.31,
    "sub_retail": 1.07,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 1.82,
+   "list_close_pct": 2.23,
+   "list_high_pct": 3.64
   },
   "ujin-pharma-ipo": {
    "locked_at": "2026-12-21T14:04+05:30",
@@ -1560,5 +1566,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T15:09+05:30"
+ "updated_at": "2026-12-24T11:16+05:30"
 }
