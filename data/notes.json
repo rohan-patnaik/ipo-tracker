@@ -1,314 +1,314 @@
 {
- "updated_at": "2026-12-17T21:45+05:30",
- "headline": "GMP sites went dark mid-Dec after new SEBI guidance; the tracker now reads gmpipowatch.in (a day or two behind). Anant (17 Dec) calls Anjali LabTech 'best IPO of the week' (closes Tue 22 Dec). Carlsberg India closes Mon 21 Dec.",
- "benchmark_note": "Anant never states a fixed GMP cut-off. In his ranking videos, A-category calls have carried about 15% GMP or more (German Green Steel was A at 15–17%), B sat around 6–15%, and C around 5%. Your 15% gate matches his pattern.",
- "ipos": {
-  "tonbo-imaging-india-ipo": {
-   "anant": "A",
-   "anant_said": [
-    "Rated A. High-tech defence: thermal imaging, night vision, electro-optical systems, with international defence credentials.",
-    "Negatives: revenue fell 22% in FY26, working capital is stretched, Q1 FY27 was a loss, and P/E is above 75.",
-    "Do not decide on GMP alone. Watch whether the anchor book and HNI demand match the defence-sector buzz."
-   ],
-   "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=37",
-   "risk": "Medium",
-   "risk_why": "Huge GMP cushion and strong HNI demand, but the valuation is stretched and the latest quarter was a loss, so the GMP can swing.",
-   "anant_updated": "2026-10-13",
-   "you": {
-    "applied": true,
-    "allotted": false,
-    "gain_inr": 0
-   }
+  "updated_at": "2026-12-17T21:45+05:30",
+  "headline": "GMP sites went dark mid-Dec after new SEBI guidance; the tracker now reads gmpipowatch.in (a day or two behind). Anant (17 Dec) calls Anjali LabTech 'best IPO of the week' (closes Tue 22 Dec). Carlsberg India closes Mon 21 Dec.",
+  "benchmark_note": "Anant never states a fixed GMP cut-off. In his ranking videos, A-category calls have carried about 15% GMP or more (German Green Steel was A at 15–17%), B sat around 6–15%, and C around 5%. Your 15% gate matches his pattern.",
+  "ipos": {
+    "tonbo-imaging-india-ipo": {
+      "anant": "A",
+      "anant_said": [
+        "Rated A. High-tech defence: thermal imaging, night vision, electro-optical systems, with international defence credentials.",
+        "Negatives: revenue fell 22% in FY26, working capital is stretched, Q1 FY27 was a loss, and P/E is above 75.",
+        "Do not decide on GMP alone. Watch whether the anchor book and HNI demand match the defence-sector buzz."
+      ],
+      "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=37",
+      "risk": "Medium",
+      "risk_why": "Huge GMP cushion and strong HNI demand, but the valuation is stretched and the latest quarter was a loss, so the GMP can swing.",
+      "anant_updated": "2026-10-13",
+      "you": {
+        "applied": true,
+        "allotted": false,
+        "gain_inr": 0
+      }
+    },
+    "bonfiglioli-transmissions-ipo": {
+      "anant": "A",
+      "anant_said": [
+        "Rated A. Italian parent, high profitability, almost no debt (D/E 0.01), ROCE ~25%; renewables and automation exposure.",
+        "Negatives: the entire issue is OFS, it pays royalty to the parent, related-party spends are ~30%, and P/E 46 is toward the higher side.",
+        "Big issue (₹2,533 Cr): keep watching subscription until the last day."
+      ],
+      "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=360",
+      "risk": "Medium",
+      "risk_why": "GMP clears 15% but has been volatile; QIB was only 0.40× at the 2 pm lock, then finished at 120.78× by the close.",
+      "anant_updated": "2026-10-13",
+      "you": {
+        "applied": true,
+        "allotted": false,
+        "gain_inr": 0
+      }
+    },
+    "zetwerk-ipo": {
+      "anant": "B",
+      "anant_said": [
+        "Rated low B. ₹5,000 Cr+ issue with only ~10% GMP.",
+        "Revenue is growing 55% a year with blue-chip clients, but the net loss was ₹1,600 Cr in FY26 and 40% of revenue earns ~1% margin."
+      ],
+      "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=508",
+      "risk": "High",
+      "risk_why": "Loss-making, GMP under 10%, and only 0.31× subscribed after two days.",
+      "anant_updated": "2026-10-13"
+    },
+    "sahajanand-medical-technologies-ipo": {
+      "anant": "B",
+      "anant_said": [
+        "Rated B. 100+ patents, sells in 76 countries, PAT up 175% in FY26.",
+        "Negatives: P/E about 58, borrowings up from ₹175 Cr to ₹269 Cr, and little market buzz."
+      ],
+      "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=625",
+      "risk": "High",
+      "risk_why": "GMP around 6% and the issue was undersubscribed (0.83×) after two days.",
+      "anant_updated": "2026-10-13"
+    },
+    "jio-platforms-ipo": {
+      "anant": "A?",
+      "anant_said": [
+        "28 Oct Telegram on listing day: 'Diwali came early', 'Jio 🔥🔥🔥'. Listed at ₹1,358 (+21.4%), in line with the ~22% GMP.",
+        "26 Oct Telegram: allotment ratio — retail 3 out of 4 applicants, sHNI 1 in 9, bHNI 1 in 3; shareholder quota 7.59× (proportionate). Check on KFin (ipostatus.kfintech.com).",
+        "23 Oct Telegram (after close): 'JIO Platforms IPO creates a buzz': total bids above ₹3 lakh Cr, QIB bids alone above ₹2 lakh Cr. Final subscription (Chittorgarh): QIB 67.15×, NII 13.99×, retail 2.76×, overall 21.36×.",
+        "23 Oct Telegram (last day, 12 pm): QIB 14.38× (₹78,850 Cr), bHNI 10.73×, sHNI 6.68×, retail 2.02×, shareholder 5.68×, overall 6.87×; 97.24 lakh forms, retail 1.03× by applications. Also: an oversubscribed shareholder quota is allotted proportionately. No grade change, no red flag.",
+        "22 Oct video '7 mistakes that get IPO applications rejected' (no new grade): expects at least 1 lakh Jio applications to be rejected. One application per PAN across all demats; PAN and demat details must match exactly; approve the UPI mandate and keep the money in the bank until allotment; bid at the upper price (cut-off); apply in the primary holder's name from your own bank account; anything after the cut-off time is rejected.",
+        "No A/B/C label yet. He calls the ~20% GMP 'healthy' and the IPO 'very interesting'.",
+        "21 Oct midday Telegram: 'Sudden selling in Jio Platforms in grey market. GMP down', alongside 'Market all round selling'. A caution, not a call to skip.",
+        "21 Oct short: fully subscribed in 15 minutes; GMP ~24%, the highest of its trend so far. Warns that many applications will be rejected: only one retail application per PAN (the Reliance shareholder quota is the only extra), approve the UPI mandate, and enter demat/bank details correctly.",
+        "21 Oct Telegram (day 1): 'JIO QIB 15700 CR 🔥' and 'Today it's about Jai Jio'.",
+        "19 Oct Telegram: anchor list out, 212 names (LIC, BlackRock, Fidelity, Govt of Singapore, HDFC/ICICI/SBI/Kotak MFs). He calls it 'overall a good quality anchor book'.",
+        "19 Oct video '10 things to know': a factual explainer, no grade. 100% fresh issue; ₹27,500 Cr (~91%) repays Reliance Jio Infocomm debt; P/E ~33 vs Airtel ~42; 53 Cr subscribers and ~60% of India's mobile data traffic.",
+        "Shareholder quota (₹2,500 Cr): if you held at least one Reliance share in any demat on your PAN on 14 Oct, you can file a second application there. He says it's allotted proportionately, not by lottery, so a bigger bid (up to just under ₹2L) gets more, and if money is limited he'd pick the shareholder quota over retail. Employees get ₹54 off."
+      ],
+      "video": "https://www.youtube.com/watch?v=_xSRCh58tlk",
+      "risk": "Medium",
+      "risk_why": "Strong business, quality anchors and heavy day-1 QIB demand, but a ₹30,213 Cr issue is a lot of supply and the GMP already dipped midday on 21 Oct with the broader market.",
+      "lots_note": "A mega issue may give more than 1 lot to every applicant. If you're fine blocking more, apply up to the retail maximum (14 lots, ₹1,87,992); otherwise apply 1 lot.",
+      "anant_updated": "2026-10-28",
+      "you": {
+        "applied": true,
+        "allotted": null,
+        "gain_inr": null
+      }
+    },
+    "paras-healthcare-ipo": {
+      "anant": "—",
+      "anant_said": [
+        "Not covered yet. Expect his ranking video before it closes on Fri 23 Oct."
+      ],
+      "video": null,
+      "risk": "High",
+      "risk_why": "GMP has fallen to ~6–7%, well under the gate, and it made losses in FY24 and FY25 before turning profitable in FY26."
+    },
+    "hd-fire-protect-ipo": {
+      "anant": "A",
+      "anant_said": [
+        "Rated A ('interesting to watch'). No.2 fire-protection equipment maker, ROCE 40%; but the whole issue is OFS and it depends heavily on a few suppliers."
+      ],
+      "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=220",
+      "risk": "Low",
+      "risk_why": "131× subscribed with a stable ~25% GMP.",
+      "verdict": "APPLY",
+      "condition": "Closed 15 Oct, before the tracker started. If you applied, check allotment and use the listing-day plan.",
+      "lots": 0,
+      "tracked": false
+    },
+    "fusion-cx-ipo": {
+      "anant": "C",
+      "anant_said": [
+        "Rated C. ~5% GMP; risk of AI disruption, 85% of revenue from North America, top 5 customers bring 40%."
+      ],
+      "video": null,
+      "risk": "High",
+      "risk_why": "GMP ~5% and falling.",
+      "verdict": "SKIP",
+      "condition": "Closed 16 Oct. C-rated; nothing to do.",
+      "lots": 0,
+      "tracked": false
+    },
+    "bls-polymers-ipo": {
+      "anant": "—",
+      "anant_said": [
+        "Not covered by Anant (no video or Telegram post on it before the close)."
+      ],
+      "risk": "Medium",
+      "risk_why": "Strong GMP (~34–37%) and heavy subscription, but no view from Anant.",
+      "you": {
+        "applied": true,
+        "allotted": null,
+        "gain_inr": null
+      }
+    },
+    "crystal-crop-protection-ipo": {
+      "anant": "B",
+      "anant_updated": "2026-11-18",
+      "video": "https://www.youtube.com/watch?v=mRFyCeTHM7k",
+      "anant_said": [
+        "18 Nov video (both IPOs): no letter grade; puts it in his 'interesting to watch out' bucket, not an apply.",
+        "Price band ₹259–272 came in above the ~₹250 expected; small ₹455 Cr issue (₹355 Cr fresh, ~₹100 Cr OFS).",
+        "Revenue +16%, PAT +22% (FY26 vs FY25), but borrowings keep rising (₹952 Cr) and working capital is long (~265 days).",
+        "Red flag he dislikes: legal/regulatory proceedings, ~₹75 Cr for foreign-trade-policy violations against the company, directors and promoter.",
+        "GMP fell from 14–15% to ~5%. He'll look closer only if anchor book and subscription come in 'crazy'; otherwise cautious."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~6%, well under 15%; regulatory proceedings (~₹75 Cr) and rising debt."
+    },
+    "mahanadi-coalfields-ipo": {
+      "anant": "B",
+      "anant_updated": "2026-11-18",
+      "video": "https://www.youtube.com/watch?v=mRFyCeTHM7k",
+      "anant_said": [
+        "18 Nov video: 'interesting to watch out'; decide after the anchor book, QIB response and subscription.",
+        "Coal India subsidiary, ~21% of India's coal; PAT ~₹10,700 Cr, EBITDA margin ~43–47%, P/E ~8.4, market cap ~₹90,000 Cr.",
+        "Shareholder quota for anyone who held 1 Coal India share on the cut-off (12–13 Nov). Retail lot 110 shares = ₹14,960.",
+        "Negatives: revenue −3%, PAT −1% last year; price ₹136 set 5–10% above expectations; 97% thermal coal; ₹2,864 Cr demand notice (contingent liability).",
+        "GMP slid from 15–20% before the price band to ~₹4 (3%)."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~3–5%, under 15%; flat-to-falling recent financials and a ₹2,864 Cr contingent liability."
+    },
+    "encube-ethicals-ipo": {
+      "anant": "A",
+      "anant_updated": "2026-12-02",
+      "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+      "anant_said": [
+        "2 Dec ranking video: A category, 'interesting IPO to play'.",
+        "Global leader in topical medicines (creams, gels, patches), ~13.8% market share; revenue ₹351→₹862 Cr in two years; RoNW ~25%; 11 regulatory approvals.",
+        "Negatives: entire ₹2,830 Cr issue is OFS, P/E ~45.7 is not cheap, ~85% output from one Goa plant.",
+        "GMP ~25% (₹150+), steady."
+      ],
+      "risk": "Low",
+      "risk_why": "GMP ~25–28% and steady; profitable, fast-growing; but full OFS at a rich P/E."
+    },
+    "monomark-engineering-ipo": {
+      "anant": "A",
+      "anant_updated": "2026-12-02",
+      "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+      "anant_said": [
+        "2 Dec ranking video: A category, small ₹175 Cr all-fresh issue at ₹60–65; GMP ~₹17 (25–26%), consistent.",
+        "Order book ₹1,700 Cr+ (~3× revenue); FY26 profit +42%; clients include Hindustan Zinc / Vedanta group.",
+        "Negatives: top 5 customers = 91% of revenue; ₹25 Cr profit but only ₹8 Cr operating cash flow; ₹120 Cr of proceeds go to working capital.",
+        "Valuation comfortable: P/E ~17 pre-IPO."
+      ],
+      "risk": "Medium",
+      "risk_why": "GMP ~25% and steady, fair P/E; heavy customer concentration and weak cash conversion."
+    },
+    "matangi-rubber-ipo": {
+      "anant": "A",
+      "anant_updated": "2026-12-02",
+      "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+      "anant_said": [
+        "2 Dec ranking video: A category, though 'a little below' Encube and Monomark.",
+        "₹125 Cr issue at ₹163–172, P/E ~17; profit up ~5× in two years (₹4 Cr → ₹20 Cr+), revenue CAGR ~24%; diversifying into rubber recycling and solid tyres.",
+        "Negatives: a depreciation accounting change added ₹2.45 Cr to profit; ₹22 Cr profit but only ~₹3 Cr cash flow; borrowings over ₹100 Cr.",
+        "GMP 19–20%; says a lot depends on the anchor book."
+      ],
+      "risk": "Medium",
+      "risk_why": "GMP ~20%, just over the gate; profit growth partly helped by an accounting change, weak cash flow.",
+      "you": {
+        "applied": true,
+        "allotted": null,
+        "gain_inr": null
+      }
+    },
+    "integris-medtech-ipo": {
+      "anant": "B",
+      "anant_updated": "2026-12-02",
+      "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+      "anant_said": [
+        "2 Dec ranking video: B category; study deeper and watch the response.",
+        "₹1,100 Cr issue (₹600 Cr fresh) at ₹450–473; 25% share in its segment; sells in 68 countries; fresh money cuts debt.",
+        "Negatives: ₹169 Cr of ₹291 Cr profit is one-off; June-26 quarter profit fell ~84%; depends on 17 recent acquisitions; post-IPO P/E ~32.",
+        "GMP ~9%. Retail quota only 10%."
+      ],
+      "risk": "High",
+      "risk_why": "GMP well under 15%; profit quality questions."
+    },
+    "swara-baby-products-ipo": {
+      "anant": "C",
+      "anant_updated": "2026-12-02",
+      "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
+      "anant_said": [
+        "2 Dec ranking video: C category.",
+        "₹800 Cr issue; contract maker of baby/adult diapers and hygiene products.",
+        "Falling return ratios, ~78% of revenue from baby diapers, top 10 customers = 80% of revenue; post-IPO P/E ~48 (pre ~28).",
+        "GMP only ~2%."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~1–2%, C-rated, rich valuation."
+    },
+    "lalbaba-engineering-ipo": {
+      "anant": "B",
+      "anant_updated": "2026-12-10",
+      "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+      "anant_said": [
+        "10 Dec ranking video: #1 of four, but 'an average IPO, not amazing, not bad'; market expects ~8–10% listing.",
+        "India's largest cold-finished seamless tube maker (85,000 t/yr); ₹967 Cr issue (₹680 Cr fresh) at ₹400–422.",
+        "Free cash flow was negative for two years (positive ₹39 Cr in FY27); valuation looks expensive.",
+        "Would consider it only if QIB, the anchor book and HNI demand come in strong."
+      ],
+      "risk": "Medium",
+      "risk_why": "GMP ~17–19% but Anant calls it average; expensive valuation."
+    },
+    "social-worth-technologies-ipo": {
+      "anant": "B",
+      "anant_updated": "2026-12-10",
+      "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+      "anant_said": [
+        "10 Dec ranking video (Fibe): #2 of four; market expects only ~3–5% listing; watch QIB and HNI interest.",
+        "Profit +126% in FY26, +78.5% in H1 FY27; AUM over ₹10,000 Cr; 95% of loans automated; 59% of customers acquired directly.",
+        "Negatives: 99%+ of loans unsecured, mostly personal loans; ₹3,900 Cr of guarantees (contingent liability); NPA-cycle risk."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~1–4%, unsecured lending book."
+    },
+    "incred-holdings-ipo": {
+      "anant": "C",
+      "anant_updated": "2026-12-10",
+      "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+      "anant_said": [
+        "10 Dec ranking video: #3 of four, 'a somewhat risky IPO'; market expects only 2–3% listing.",
+        "₹1,494 Cr issue (₹750 Cr fresh); KKR selling a large stake (debate over whether at an ~18% discount to its cost).",
+        "75% of loans unsecured; 18% are education loans hit by US immigration policy; ₹82 Cr written off; P/B ~1.75 is not cheap.",
+        "Only worth considering if HNIs get excited."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~1–2%, C-rated, unsecured book and OFS overhang."
+    },
+    "veritas-finance-ipo": {
+      "anant": "C",
+      "anant_updated": "2026-12-10",
+      "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
+      "anant_said": [
+        "10 Dec ranking video: last (#4) of four; market expects 0–3% listing.",
+        "₹1,184 Cr issue (₹900 Cr fresh) at ₹333–351; secured rural lending, cost of funds falling (9.78% → 8.66%).",
+        "Operating costs ~52% vs peers' 29–37%; rising repayment stress; 42% of loans in Tamil Nadu.",
+        "Too many similar lenders listing the same week."
+      ],
+      "risk": "High",
+      "risk_why": "GMP ~0%, C-rated."
+    },
+    "anjali-labtech-ipo": {
+      "anant": "A?",
+      "anant_updated": "2026-12-17",
+      "video": "https://www.youtube.com/watch?v=9fIrHtAxwpA",
+      "anant_said": [
+        "17 Dec review video + Telegram: 'best IPO of the week I feel', 'listing gain expected obviously'; no letter grade.",
+        "Promoters cut the OFS by ~40% before the IPO (confidence signal); revenue +30%, PAT +37% (FY26 vs FY25); assets past ₹1,000 Cr.",
+        "Negatives: margin down from ~39% to ~31%; ₹514 Cr of new machinery while current capacity is under-used; one customer ~30% of revenue.",
+        "Says he can no longer quote GMP 'due to compliance' (new SEBI rule)."
+      ],
+      "risk": "Medium",
+      "risk_why": "Strong demand signals and growth, but customer concentration and falling margins.",
+      "you": {
+        "applied": true,
+        "allotted": null
+      }
+    },
+    "sagar-defence-engineering-ipo": {
+      "anant_said": [
+        "23 Dec Telegram: 'Sagar IPO may get extended by 3 days, also with withdraw option' (no grade; extension with a withdrawal window usually follows a material change or weak demand)."
+      ],
+      "anant_updated": "2026-12-23",
+      "anant": "—",
+      "risk": "—"
+    }
   },
-  "bonfiglioli-transmissions-ipo": {
-   "anant": "A",
-   "anant_said": [
-    "Rated A. Italian parent, high profitability, almost no debt (D/E 0.01), ROCE ~25%; renewables and automation exposure.",
-    "Negatives: the entire issue is OFS, it pays royalty to the parent, related-party spends are ~30%, and P/E 46 is toward the higher side.",
-    "Big issue (₹2,533 Cr): keep watching subscription until the last day."
-   ],
-   "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=360",
-   "risk": "Medium",
-   "risk_why": "GMP clears 15% but has been volatile; QIB was only 0.40× at the 2 pm lock, then finished at 120.78× by the close.",
-   "anant_updated": "2026-10-13",
-   "you": {
-    "applied": true,
-    "allotted": false,
-    "gain_inr": 0
-   }
-  },
-  "zetwerk-ipo": {
-   "anant": "B",
-   "anant_said": [
-    "Rated low B. ₹5,000 Cr+ issue with only ~10% GMP.",
-    "Revenue is growing 55% a year with blue-chip clients, but the net loss was ₹1,600 Cr in FY26 and 40% of revenue earns ~1% margin."
-   ],
-   "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=508",
-   "risk": "High",
-   "risk_why": "Loss-making, GMP under 10%, and only 0.31× subscribed after two days.",
-   "anant_updated": "2026-10-13"
-  },
-  "sahajanand-medical-technologies-ipo": {
-   "anant": "B",
-   "anant_said": [
-    "Rated B. 100+ patents, sells in 76 countries, PAT up 175% in FY26.",
-    "Negatives: P/E about 58, borrowings up from ₹175 Cr to ₹269 Cr, and little market buzz."
-   ],
-   "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=625",
-   "risk": "High",
-   "risk_why": "GMP around 6% and the issue was undersubscribed (0.83×) after two days.",
-   "anant_updated": "2026-10-13"
-  },
-  "jio-platforms-ipo": {
-   "anant": "A?",
-   "anant_said": [
-    "28 Oct Telegram on listing day: 'Diwali came early', 'Jio 🔥🔥🔥'. Listed at ₹1,358 (+21.4%), in line with the ~22% GMP.",
-    "26 Oct Telegram: allotment ratio — retail 3 out of 4 applicants, sHNI 1 in 9, bHNI 1 in 3; shareholder quota 7.59× (proportionate). Check on KFin (ipostatus.kfintech.com).",
-    "23 Oct Telegram (after close): 'JIO Platforms IPO creates a buzz': total bids above ₹3 lakh Cr, QIB bids alone above ₹2 lakh Cr. Final subscription (Chittorgarh): QIB 67.15×, NII 13.99×, retail 2.76×, overall 21.36×.",
-    "23 Oct Telegram (last day, 12 pm): QIB 14.38× (₹78,850 Cr), bHNI 10.73×, sHNI 6.68×, retail 2.02×, shareholder 5.68×, overall 6.87×; 97.24 lakh forms, retail 1.03× by applications. Also: an oversubscribed shareholder quota is allotted proportionately. No grade change, no red flag.",
-    "22 Oct video '7 mistakes that get IPO applications rejected' (no new grade): expects at least 1 lakh Jio applications to be rejected. One application per PAN across all demats; PAN and demat details must match exactly; approve the UPI mandate and keep the money in the bank until allotment; bid at the upper price (cut-off); apply in the primary holder's name from your own bank account; anything after the cut-off time is rejected.",
-    "No A/B/C label yet. He calls the ~20% GMP 'healthy' and the IPO 'very interesting'.",
-    "21 Oct midday Telegram: 'Sudden selling in Jio Platforms in grey market. GMP down', alongside 'Market all round selling'. A caution, not a call to skip.",
-    "21 Oct short: fully subscribed in 15 minutes; GMP ~24%, the highest of its trend so far. Warns that many applications will be rejected: only one retail application per PAN (the Reliance shareholder quota is the only extra), approve the UPI mandate, and enter demat/bank details correctly.",
-    "21 Oct Telegram (day 1): 'JIO QIB 15700 CR 🔥' and 'Today it's about Jai Jio'.",
-    "19 Oct Telegram: anchor list out, 212 names (LIC, BlackRock, Fidelity, Govt of Singapore, HDFC/ICICI/SBI/Kotak MFs). He calls it 'overall a good quality anchor book'.",
-    "19 Oct video '10 things to know': a factual explainer, no grade. 100% fresh issue; ₹27,500 Cr (~91%) repays Reliance Jio Infocomm debt; P/E ~33 vs Airtel ~42; 53 Cr subscribers and ~60% of India's mobile data traffic.",
-    "Shareholder quota (₹2,500 Cr): if you held at least one Reliance share in any demat on your PAN on 14 Oct, you can file a second application there. He says it's allotted proportionately, not by lottery, so a bigger bid (up to just under ₹2L) gets more, and if money is limited he'd pick the shareholder quota over retail. Employees get ₹54 off."
-   ],
-   "video": "https://www.youtube.com/watch?v=_xSRCh58tlk",
-   "risk": "Medium",
-   "risk_why": "Strong business, quality anchors and heavy day-1 QIB demand, but a ₹30,213 Cr issue is a lot of supply and the GMP already dipped midday on 21 Oct with the broader market.",
-   "lots_note": "A mega issue may give more than 1 lot to every applicant. If you're fine blocking more, apply up to the retail maximum (14 lots, ₹1,87,992); otherwise apply 1 lot.",
-   "anant_updated": "2026-10-28",
-   "you": {
-    "applied": true,
-    "allotted": null,
-    "gain_inr": null
-   }
-  },
-  "paras-healthcare-ipo": {
-   "anant": "—",
-   "anant_said": [
-    "Not covered yet. Expect his ranking video before it closes on Fri 23 Oct."
-   ],
-   "video": null,
-   "risk": "High",
-   "risk_why": "GMP has fallen to ~6–7%, well under the gate, and it made losses in FY24 and FY25 before turning profitable in FY26."
-  },
-  "hd-fire-protect-ipo": {
-   "anant": "A",
-   "anant_said": [
-    "Rated A ('interesting to watch'). No.2 fire-protection equipment maker, ROCE 40%; but the whole issue is OFS and it depends heavily on a few suppliers."
-   ],
-   "video": "https://www.youtube.com/watch?v=_oiGEjuRGbU&t=220",
-   "risk": "Low",
-   "risk_why": "131× subscribed with a stable ~25% GMP.",
-   "verdict": "APPLY",
-   "condition": "Closed 15 Oct, before the tracker started. If you applied, check allotment and use the listing-day plan.",
-   "lots": 0,
-   "tracked": false
-  },
-  "fusion-cx-ipo": {
-   "anant": "C",
-   "anant_said": [
-    "Rated C. ~5% GMP; risk of AI disruption, 85% of revenue from North America, top 5 customers bring 40%."
-   ],
-   "video": null,
-   "risk": "High",
-   "risk_why": "GMP ~5% and falling.",
-   "verdict": "SKIP",
-   "condition": "Closed 16 Oct. C-rated; nothing to do.",
-   "lots": 0,
-   "tracked": false
-  },
-  "bls-polymers-ipo": {
-   "anant": "—",
-   "anant_said": [
-    "Not covered by Anant (no video or Telegram post on it before the close)."
-   ],
-   "risk": "Medium",
-   "risk_why": "Strong GMP (~34–37%) and heavy subscription, but no view from Anant.",
-   "you": {
-    "applied": true,
-    "allotted": null,
-    "gain_inr": null
-   }
-  },
-  "crystal-crop-protection-ipo": {
-   "anant": "B",
-   "anant_updated": "2026-11-18",
-   "video": "https://www.youtube.com/watch?v=mRFyCeTHM7k",
-   "anant_said": [
-    "18 Nov video (both IPOs): no letter grade; puts it in his 'interesting to watch out' bucket, not an apply.",
-    "Price band ₹259–272 came in above the ~₹250 expected; small ₹455 Cr issue (₹355 Cr fresh, ~₹100 Cr OFS).",
-    "Revenue +16%, PAT +22% (FY26 vs FY25), but borrowings keep rising (₹952 Cr) and working capital is long (~265 days).",
-    "Red flag he dislikes: legal/regulatory proceedings, ~₹75 Cr for foreign-trade-policy violations against the company, directors and promoter.",
-    "GMP fell from 14–15% to ~5%. He'll look closer only if anchor book and subscription come in 'crazy'; otherwise cautious."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~6%, well under 15%; regulatory proceedings (~₹75 Cr) and rising debt."
-  },
-  "mahanadi-coalfields-ipo": {
-   "anant": "B",
-   "anant_updated": "2026-11-18",
-   "video": "https://www.youtube.com/watch?v=mRFyCeTHM7k",
-   "anant_said": [
-    "18 Nov video: 'interesting to watch out'; decide after the anchor book, QIB response and subscription.",
-    "Coal India subsidiary, ~21% of India's coal; PAT ~₹10,700 Cr, EBITDA margin ~43–47%, P/E ~8.4, market cap ~₹90,000 Cr.",
-    "Shareholder quota for anyone who held 1 Coal India share on the cut-off (12–13 Nov). Retail lot 110 shares = ₹14,960.",
-    "Negatives: revenue −3%, PAT −1% last year; price ₹136 set 5–10% above expectations; 97% thermal coal; ₹2,864 Cr demand notice (contingent liability).",
-    "GMP slid from 15–20% before the price band to ~₹4 (3%)."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~3–5%, under 15%; flat-to-falling recent financials and a ₹2,864 Cr contingent liability."
-  },
-  "encube-ethicals-ipo": {
-   "anant": "A",
-   "anant_updated": "2026-12-02",
-   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
-   "anant_said": [
-    "2 Dec ranking video: A category, 'interesting IPO to play'.",
-    "Global leader in topical medicines (creams, gels, patches), ~13.8% market share; revenue ₹351→₹862 Cr in two years; RoNW ~25%; 11 regulatory approvals.",
-    "Negatives: entire ₹2,830 Cr issue is OFS, P/E ~45.7 is not cheap, ~85% output from one Goa plant.",
-    "GMP ~25% (₹150+), steady."
-   ],
-   "risk": "Low",
-   "risk_why": "GMP ~25–28% and steady; profitable, fast-growing; but full OFS at a rich P/E."
-  },
-  "monomark-engineering-ipo": {
-   "anant": "A",
-   "anant_updated": "2026-12-02",
-   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
-   "anant_said": [
-    "2 Dec ranking video: A category, small ₹175 Cr all-fresh issue at ₹60–65; GMP ~₹17 (25–26%), consistent.",
-    "Order book ₹1,700 Cr+ (~3× revenue); FY26 profit +42%; clients include Hindustan Zinc / Vedanta group.",
-    "Negatives: top 5 customers = 91% of revenue; ₹25 Cr profit but only ₹8 Cr operating cash flow; ₹120 Cr of proceeds go to working capital.",
-    "Valuation comfortable: P/E ~17 pre-IPO."
-   ],
-   "risk": "Medium",
-   "risk_why": "GMP ~25% and steady, fair P/E; heavy customer concentration and weak cash conversion."
-  },
-  "matangi-rubber-ipo": {
-   "anant": "A",
-   "anant_updated": "2026-12-02",
-   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
-   "anant_said": [
-    "2 Dec ranking video: A category, though 'a little below' Encube and Monomark.",
-    "₹125 Cr issue at ₹163–172, P/E ~17; profit up ~5× in two years (₹4 Cr → ₹20 Cr+), revenue CAGR ~24%; diversifying into rubber recycling and solid tyres.",
-    "Negatives: a depreciation accounting change added ₹2.45 Cr to profit; ₹22 Cr profit but only ~₹3 Cr cash flow; borrowings over ₹100 Cr.",
-    "GMP 19–20%; says a lot depends on the anchor book."
-   ],
-   "risk": "Medium",
-   "risk_why": "GMP ~20%, just over the gate; profit growth partly helped by an accounting change, weak cash flow.",
-   "you": {
-    "applied": true,
-    "allotted": null,
-    "gain_inr": null
-   }
-  },
-  "integris-medtech-ipo": {
-   "anant": "B",
-   "anant_updated": "2026-12-02",
-   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
-   "anant_said": [
-    "2 Dec ranking video: B category; study deeper and watch the response.",
-    "₹1,100 Cr issue (₹600 Cr fresh) at ₹450–473; 25% share in its segment; sells in 68 countries; fresh money cuts debt.",
-    "Negatives: ₹169 Cr of ₹291 Cr profit is one-off; June-26 quarter profit fell ~84%; depends on 17 recent acquisitions; post-IPO P/E ~32.",
-    "GMP ~9%. Retail quota only 10%."
-   ],
-   "risk": "High",
-   "risk_why": "GMP well under 15%; profit quality questions."
-  },
-  "swara-baby-products-ipo": {
-   "anant": "C",
-   "anant_updated": "2026-12-02",
-   "video": "https://www.youtube.com/watch?v=nbNVcNlIL3c",
-   "anant_said": [
-    "2 Dec ranking video: C category.",
-    "₹800 Cr issue; contract maker of baby/adult diapers and hygiene products.",
-    "Falling return ratios, ~78% of revenue from baby diapers, top 10 customers = 80% of revenue; post-IPO P/E ~48 (pre ~28).",
-    "GMP only ~2%."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~1–2%, C-rated, rich valuation."
-  },
-  "lalbaba-engineering-ipo": {
-   "anant": "B",
-   "anant_updated": "2026-12-10",
-   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
-   "anant_said": [
-    "10 Dec ranking video: #1 of four, but 'an average IPO, not amazing, not bad'; market expects ~8–10% listing.",
-    "India's largest cold-finished seamless tube maker (85,000 t/yr); ₹967 Cr issue (₹680 Cr fresh) at ₹400–422.",
-    "Free cash flow was negative for two years (positive ₹39 Cr in FY27); valuation looks expensive.",
-    "Would consider it only if QIB, the anchor book and HNI demand come in strong."
-   ],
-   "risk": "Medium",
-   "risk_why": "GMP ~17–19% but Anant calls it average; expensive valuation."
-  },
-  "social-worth-technologies-ipo": {
-   "anant": "B",
-   "anant_updated": "2026-12-10",
-   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
-   "anant_said": [
-    "10 Dec ranking video (Fibe): #2 of four; market expects only ~3–5% listing; watch QIB and HNI interest.",
-    "Profit +126% in FY26, +78.5% in H1 FY27; AUM over ₹10,000 Cr; 95% of loans automated; 59% of customers acquired directly.",
-    "Negatives: 99%+ of loans unsecured, mostly personal loans; ₹3,900 Cr of guarantees (contingent liability); NPA-cycle risk."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~1–4%, unsecured lending book."
-  },
-  "incred-holdings-ipo": {
-   "anant": "C",
-   "anant_updated": "2026-12-10",
-   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
-   "anant_said": [
-    "10 Dec ranking video: #3 of four, 'a somewhat risky IPO'; market expects only 2–3% listing.",
-    "₹1,494 Cr issue (₹750 Cr fresh); KKR selling a large stake (debate over whether at an ~18% discount to its cost).",
-    "75% of loans unsecured; 18% are education loans hit by US immigration policy; ₹82 Cr written off; P/B ~1.75 is not cheap.",
-    "Only worth considering if HNIs get excited."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~1–2%, C-rated, unsecured book and OFS overhang."
-  },
-  "veritas-finance-ipo": {
-   "anant": "C",
-   "anant_updated": "2026-12-10",
-   "video": "https://www.youtube.com/watch?v=X3g0JGs_YsY",
-   "anant_said": [
-    "10 Dec ranking video: last (#4) of four; market expects 0–3% listing.",
-    "₹1,184 Cr issue (₹900 Cr fresh) at ₹333–351; secured rural lending, cost of funds falling (9.78% → 8.66%).",
-    "Operating costs ~52% vs peers' 29–37%; rising repayment stress; 42% of loans in Tamil Nadu.",
-    "Too many similar lenders listing the same week."
-   ],
-   "risk": "High",
-   "risk_why": "GMP ~0%, C-rated."
-  },
-  "anjali-labtech-ipo": {
-   "anant": "A?",
-   "anant_updated": "2026-12-17",
-   "video": "https://www.youtube.com/watch?v=9fIrHtAxwpA",
-   "anant_said": [
-    "17 Dec review video + Telegram: 'best IPO of the week I feel', 'listing gain expected obviously'; no letter grade.",
-    "Promoters cut the OFS by ~40% before the IPO (confidence signal); revenue +30%, PAT +37% (FY26 vs FY25); assets past ₹1,000 Cr.",
-    "Negatives: margin down from ~39% to ~31%; ₹514 Cr of new machinery while current capacity is under-used; one customer ~30% of revenue.",
-    "Says he can no longer quote GMP 'due to compliance' (new SEBI rule)."
-   ],
-   "risk": "Medium",
-   "risk_why": "Strong demand signals and growth, but customer concentration and falling margins.",
-   "you": {
-    "applied": true,
-    "allotted": null
-   }
-  },
-  "sagar-defence-engineering-ipo": {
-   "anant_said": [
-    "23 Dec Telegram: 'Sagar IPO may get extended by 3 days, also with withdraw option' (no grade; extension with a withdrawal window usually follows a material change or weak demand)."
-   ],
-   "anant_updated": "2026-12-23",
-   "anant": "—",
-   "risk": "—"
-  }
- },
- "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
- "_override_format": "To veto on Anant's latest view, add \"override\": {\"verdict\": \"SKIP\", \"reason\": \"...\"}. Overrides can only force SKIP."
+  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
+  "_override_format": "To veto on Anant's latest view, add \"override\": {\"verdict\": \"SKIP\", \"reason\": \"...\"}. Overrides can only force SKIP."
 }
