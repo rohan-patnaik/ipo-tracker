@@ -1564,7 +1564,121 @@
     "applied": true,
     "allotted": true
    }
+  },
+  "krishna-buildspace-ipo": {
+   "locked_at": "2026-12-24T15:25+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     true,
+     "1.01× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Krishna Buildspace",
+   "slug": "krishna-buildspace-ipo",
+   "id": "2839",
+   "board": "mainboard",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "issue_price": 136.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 3.46,
+   "sub_retail": 4.45,
+   "listed": false,
+   "you": null
+  },
+  "supreet-chemicals-ipo": {
+   "locked_at": "2026-12-24T15:25+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     true,
+     "6.73× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Supreet Chemicals",
+   "slug": "supreet-chemicals-ipo",
+   "id": "2598",
+   "board": "mainboard",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "issue_price": 142.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 18.12,
+   "sub_retail": 9.77,
+   "listed": false,
+   "you": null
+  },
+  "sagar-defence-engineering-ipo": {
+   "locked_at": "2026-12-24T15:25+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     true,
+     "1.31× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Sagar Defence Engineering",
+   "slug": "sagar-defence-engineering-ipo",
+   "id": "3233",
+   "board": "mainboard",
+   "close": "2026-12-24",
+   "listing": "2026-12-30",
+   "issue_price": 98.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 1.32,
+   "sub_retail": 1.95,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-24T12:40+05:30"
+ "updated_at": "2026-12-24T15:25+05:30"
 }
