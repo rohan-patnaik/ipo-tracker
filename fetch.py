@@ -9,10 +9,11 @@ import html
 import json
 import re
 import os
-import signal
+import socket
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -31,35 +32,47 @@ TODAY = dt.datetime.now(IST).date()
 WINDOW_BACK, WINDOW_AHEAD = 6, 21  # days around today an IPO must touch to be tracked
 
 
-def _too_slow(*_):
-    raise TimeoutError("request took over 45 s")
+START = time.monotonic()
+BUDGET = 300  # seconds (~20 min of serial fetching at 4 workers); past this, remaining requests fail fast so the page still publishes what we have
+REQUEST_CAP = 45  # seconds for one whole request, even when a server trickles bytes
+WORKERS = 4  # IPOs fetched at once; small to stay polite to Chittorgarh and friends
 
 
-START = time.time()
-BUDGET = 600  # seconds; past this, remaining requests fail fast so the page still publishes what we have
+def _read_capped(r, deadline):
+    """Read the body in chunks, bounding every socket wait by what is left before the deadline.
+    Works in any thread (unlike signal.alarm, which only fires on the main thread)."""
+    sock = getattr(getattr(getattr(r, "fp", None), "raw", None), "_sock", None)
+    chunks = []
+    while not r.isclosed():  # http.client closes the response once the body is fully read
+        left = deadline - time.monotonic()
+        if left <= 0:
+            raise TimeoutError(f"request took over {REQUEST_CAP} s")
+        if sock is not None:
+            sock.settimeout(min(30, left))
+        try:
+            chunk = r.read1(65536)
+        except socket.timeout:  # an alias of TimeoutError from 3.10; spelled out for older Pythons
+            raise TimeoutError(f"request took over {REQUEST_CAP} s") from None
+        if not chunk:
+            break
+        chunks.append(chunk)
+    return b"".join(chunks)
 
 
 def get(url, tries=3):
     """Retry timeouts and network errors: one slow response from Chittorgarh used to fail the whole job."""
     for n in range(tries):
-        if time.time() - START > BUDGET:
+        now = time.monotonic()
+        if now - START > BUDGET:
             raise TimeoutError("fetch time budget used up")
-        t0 = time.time()
+        deadline = min(now + REQUEST_CAP, START + BUDGET)
         try:
             req = urllib.request.Request(url, headers=UA)
-            # the socket timeout doesn't fire while a server trickles bytes; cap the whole request too
-            if hasattr(signal, "SIGALRM"):
-                signal.signal(signal.SIGALRM, _too_slow)
-                signal.alarm(45)
-            try:
-                with urllib.request.urlopen(req, timeout=30) as r:
-                    body = r.read().decode("utf-8", "ignore")
-                if time.time() - t0 > 10:
-                    print(f"slow: {time.time() - t0:.0f} s {url}", flush=True)
-                return body
-            finally:
-                if hasattr(signal, "SIGALRM"):
-                    signal.alarm(0)
+            with urllib.request.urlopen(req, timeout=min(30, max(1, deadline - now))) as r:
+                body = _read_capped(r, deadline).decode("utf-8", "ignore")
+            if time.monotonic() - now > 10:
+                print(f"slow: {time.monotonic() - now:.0f} s {url}", flush=True)
+            return body
         except urllib.error.HTTPError as e:
             if e.code < 500 or n == tries - 1:
                 raise
@@ -67,6 +80,31 @@ def get(url, tries=3):
             if n == tries - 1:
                 raise
         time.sleep(5 * (n + 1))
+
+
+def parallel(fn, items, workers=WORKERS):
+    """fn(item) for each item on a few daemon threads; results in input order.
+    Daemon threads so a wedged socket can never keep the job alive: past the budget (plus a
+    grace period) we stop waiting and report the stragglers instead of hanging the workflow."""
+    results, lock, nxt = [None] * len(items), threading.Lock(), iter(range(len(items)))
+
+    def worker():
+        while True:
+            with lock:
+                i = next(nxt, None)
+            if i is None:
+                return
+            try:
+                results[i] = fn(items[i])
+            except Exception as e:  # noqa: BLE001
+                results[i] = e
+
+    threads = [threading.Thread(target=worker, daemon=True) for _ in range(min(workers, len(items)))]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join(max(0, START + BUDGET + 60 - time.monotonic()))
+    return [TimeoutError("still running past the fetch budget") if r is None else r for r in results]
 
 
 class Tables(HTMLParser):
@@ -442,13 +480,21 @@ def main():
     RAW.mkdir(exist_ok=True)
     errors = []
     ipos = calendar_events()
-    # soonest last day first, so a slow source can't starve today's lock
-    for d in sorted(ipos.values(), key=lambda d: d.get("close") or "9"):
+    # soonest last day first, so a slow source can't starve today's lock; each IPO's steps stay
+    # sequential on one thread, a few IPOs run at once, and errors keep the old serial order
+    order = sorted(ipos.values(), key=lambda d: d.get("close") or "9")
+
+    def numbers(d):
+        errs = []
         for step in (ipo_details, subscription, gmp):
             try:
                 step(d)
             except Exception as e:  # noqa: BLE001
-                errors.append(f"{d['slug']} {step.__name__}: {e}")
+                errs.append(f"{d['slug']} {step.__name__}: {e}")
+        return errs
+
+    for d, errs in zip(order, parallel(numbers, order)):
+        errors += errs if isinstance(errs, list) else [f"{d['slug']} numbers: {errs}"]
     tg = []
     try:
         tg = telegram()
@@ -459,15 +505,17 @@ def main():
     except Exception as e:  # noqa: BLE001
         ipw = {}
         errors.append(f"ipowatch: {e}")
-    for d in ipos.values():
+
+    def second_gmp(d):
+        errs = []
         d["gmp_ipowatch"] = match(d["name"], ipw)
         if d.get("listing") and d["listing"] < dt.date.today().isoformat():
-            continue  # listed: no more grey market
+            return errs  # listed: no more grey market
         try:
             page = ipowatch_page(d["name"])
         except Exception as e:  # noqa: BLE001
             page = None
-            errors.append(f"{d['slug']} ipowatch page: {e}")
+            errs.append(f"{d['slug']} ipowatch page: {e}")
         if page:
             d["gmp_ipowatch"] = {**page["latest"], "url": page["url"]}
             if not (d.get("gmp") or {}).get("latest"):  # InvestorGain down or empty: IPOWatch's daily GMP takes over
@@ -478,9 +526,14 @@ def main():
                 gw = gmpipowatch(d)
             except Exception as e:  # noqa: BLE001
                 gw = None
-                errors.append(f"{d['slug']} gmpipowatch: {e}")
+                errs.append(f"{d['slug']} gmpipowatch: {e}")
             if gw:
                 d["gmp"] = gw
+        return errs
+
+    in_order = list(ipos.values())
+    for d, errs in zip(in_order, parallel(second_gmp, in_order)):
+        errors += errs if isinstance(errs, list) else [f"{d['slug']} second gmp: {errs}"]
 
     vids = []
     if not numbers_only:
