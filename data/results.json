@@ -1407,8 +1407,11 @@
    "gmp_at_close": null,
    "sub_total": 9.69,
    "sub_retail": 4.15,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 8.5,
+   "list_close_pct": 9.06,
+   "list_high_pct": 14.38
   },
   "hotel-polo-towers-ipo": {
    "locked_at": "2026-12-21T14:04+05:30",
@@ -1445,8 +1448,11 @@
    "gmp_at_close": null,
    "sub_total": 1.12,
    "sub_retail": 0.36,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": -10.45,
+   "list_close_pct": -9.7,
+   "list_high_pct": -1.49
   },
   "appl-containers-ipo": {
    "locked_at": "2026-12-21T14:04+05:30",
@@ -1483,8 +1489,11 @@
    "gmp_at_close": 2.93,
    "sub_total": 8.55,
    "sub_retail": 4.91,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 3.79,
+   "list_close_pct": 18.93,
+   "list_high_pct": 23.08
   },
   "carlsberg-india-ipo": {
    "locked_at": "2026-12-21T14:04+05:30",
@@ -1521,8 +1530,11 @@
    "gmp_at_close": 23.53,
    "sub_total": 64.75,
    "sub_retail": 7.83,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 19.76,
+   "list_close_pct": 18.54,
+   "list_high_pct": 23.76
   },
   "anjali-labtech-ipo": {
    "locked_at": "2026-12-22T14:13+05:30",
@@ -1680,5 +1692,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-24T22:35+05:30"
+ "updated_at": "2026-12-25T11:16+05:30"
 }
