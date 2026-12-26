@@ -1569,8 +1569,8 @@
    "call": "APPLY",
    "tracked": true,
    "gmp_at_close": 55.66,
-   "sub_total": 108.72,
-   "sub_retail": 26.53,
+   "sub_total": 103.27,
+   "sub_retail": 25.2,
    "listed": false,
    "you": {
     "applied": true,
@@ -1692,5 +1692,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-25T11:16+05:30"
+ "updated_at": "2026-12-26T16:42+05:30"
 }
