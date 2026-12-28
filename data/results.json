@@ -1571,12 +1571,15 @@
    "gmp_at_close": 55.66,
    "sub_total": 103.27,
    "sub_retail": 25.2,
-   "listed": false,
+   "listed": true,
    "you": {
     "applied": true,
     "allotted": true,
     "sold": true
-   }
+   },
+   "list_open_pct": 49.8,
+   "list_close_pct": 55.35,
+   "list_high_pct": 58.26
   },
   "krishna-buildspace-ipo": {
    "locked_at": "2026-12-24T15:25+05:30",
@@ -1693,5 +1696,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-28T11:20+05:30"
+ "updated_at": "2026-12-29T02:53+05:30"
 }
