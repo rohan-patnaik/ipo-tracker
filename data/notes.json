@@ -297,7 +297,8 @@
    "risk_why": "Strong demand signals and growth, but customer concentration and falling margins.",
    "you": {
     "applied": true,
-    "allotted": true
+    "allotted": true,
+    "sold": true
    }
   },
   "sagar-defence-engineering-ipo": {
@@ -316,7 +317,8 @@
     "25–26 Dec analysis + summary videos: no grade; neutral walkthrough, says anchor book and subscription will matter and he'll update on Telegram.",
     "Positives: revenue ₹226→488 Cr (FY24–26, ~47% CAGR), PAT ~₹70 Cr, ROE 33%, D/E 0.44; P/E ~34 at ₹265, below listed peers.",
     "Risks he flagged: 100% OFS (company gets nothing), top-10 customers 71% of FY26 revenue (~94% in Jun-26 quarter), net loss ~₹2.3 Cr in the Jun-26 quarter."
-   ]
+   ],
+   "risk": "—"
   }
  },
  "_you_format": "Per IPO, add \"you\": {\"applied\": true, \"allotted\": true|false|null, \"gain_inr\": number|null} when the owner reports it.",
