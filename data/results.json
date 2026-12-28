@@ -1574,7 +1574,8 @@
    "listed": false,
    "you": {
     "applied": true,
-    "allotted": true
+    "allotted": true,
+    "sold": true
    }
   },
   "krishna-buildspace-ipo": {
@@ -1692,5 +1693,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-26T16:42+05:30"
+ "updated_at": "2026-12-28T11:20+05:30"
 }
