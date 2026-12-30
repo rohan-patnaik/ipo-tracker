@@ -1728,8 +1728,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": null,
-   "sub_total": 7.17,
-   "sub_retail": 4.88,
+   "sub_total": 12.2,
+   "sub_retail": 7.85,
    "listed": false,
    "you": null
   },
@@ -1766,8 +1766,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": null,
-   "sub_total": 9.29,
-   "sub_retail": 4.96,
+   "sub_total": 12.53,
+   "sub_retail": 7.36,
    "listed": false,
    "you": null
   },
@@ -1804,11 +1804,11 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": null,
-   "sub_total": 3.21,
-   "sub_retail": 3.38,
+   "sub_total": 6.09,
+   "sub_retail": 5.09,
    "listed": false,
    "you": null
   }
  },
- "updated_at": "2026-12-30T15:53+05:30"
+ "updated_at": "2026-12-30T23:24+05:30"
 }
