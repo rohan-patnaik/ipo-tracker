@@ -1616,8 +1616,11 @@
    "gmp_at_close": null,
    "sub_total": 6.52,
    "sub_retail": 7.65,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 2.2,
+   "list_close_pct": -2.79,
+   "list_high_pct": 2.2
   },
   "supreet-chemicals-ipo": {
    "locked_at": "2026-12-24T15:25+05:30",
@@ -1654,8 +1657,11 @@
    "gmp_at_close": null,
    "sub_total": 42.69,
    "sub_retail": 18.94,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 7.75,
+   "list_close_pct": 0.97,
+   "list_high_pct": 14.08
   },
   "sagar-defence-engineering-ipo": {
    "locked_at": "2026-12-24T15:25+05:30",
@@ -1810,5 +1816,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-30T23:24+05:30"
+ "updated_at": "2026-12-31T01:19+05:30"
 }
