@@ -1694,7 +1694,121 @@
    "sub_retail": 2.98,
    "listed": false,
    "you": null
+  },
+  "transline-technologies-ipo": {
+   "locked_at": "2026-12-30T14:03+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     false,
+     "0.97× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Transline Technologies",
+   "slug": "transline-technologies-ipo",
+   "id": "2575",
+   "board": "mainboard",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "issue_price": 265.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 7.17,
+   "sub_retail": 4.88,
+   "listed": false,
+   "you": null
+  },
+  "shriram-food-industry-ipo": {
+   "locked_at": "2026-12-30T14:03+05:30",
+   "why": "Fails: GMP.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     true,
+     "16.52× ≥ 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Shriram Food Industry",
+   "slug": "shriram-food-industry-ipo",
+   "id": "2613",
+   "board": "mainboard",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "issue_price": 57.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 9.29,
+   "sub_retail": 4.96,
+   "listed": false,
+   "you": null
+  },
+  "oswal-cables-ipo": {
+   "locked_at": "2026-12-30T14:03+05:30",
+   "why": "Fails: GMP, QIB.",
+   "checks": [
+    [
+     "Anant",
+     null,
+     "Not covered yet"
+    ],
+    [
+     "GMP",
+     null,
+     "No GMP yet"
+    ],
+    [
+     "QIB",
+     false,
+     "0.49× < 1×"
+    ]
+   ],
+   "warn": null,
+   "gmp_at_call": null,
+   "name": "Oswal Cables",
+   "slug": "oswal-cables-ipo",
+   "id": "2677",
+   "board": "mainboard",
+   "close": "2026-12-30",
+   "listing": "2027-01-04",
+   "issue_price": 106.0,
+   "anant": "—",
+   "call": "SKIP",
+   "tracked": true,
+   "gmp_at_close": null,
+   "sub_total": 3.21,
+   "sub_retail": 3.38,
+   "listed": false,
+   "you": null
   }
  },
- "updated_at": "2026-12-29T02:53+05:30"
+ "updated_at": "2026-12-30T14:03+05:30"
 }
