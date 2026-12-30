@@ -1652,8 +1652,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": null,
-   "sub_total": 45.24,
-   "sub_retail": 20.07,
+   "sub_total": 42.69,
+   "sub_retail": 18.94,
    "listed": false,
    "you": null
   },
@@ -1690,8 +1690,8 @@
    "call": "SKIP",
    "tracked": true,
    "gmp_at_close": null,
-   "sub_total": 1.84,
-   "sub_retail": 2.98,
+   "sub_total": 1.74,
+   "sub_retail": 2.81,
    "listed": false,
    "you": null
   },
@@ -1810,5 +1810,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-30T14:03+05:30"
+ "updated_at": "2026-12-30T15:53+05:30"
 }
