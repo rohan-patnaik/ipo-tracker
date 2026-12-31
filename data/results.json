@@ -1698,8 +1698,11 @@
    "gmp_at_close": null,
    "sub_total": 1.74,
    "sub_retail": 2.81,
-   "listed": false,
-   "you": null
+   "listed": true,
+   "you": null,
+   "list_open_pct": 7.14,
+   "list_close_pct": -0.91,
+   "list_high_pct": 7.23
   },
   "transline-technologies-ipo": {
    "locked_at": "2026-12-30T14:03+05:30",
@@ -1816,5 +1819,5 @@
    "you": null
   }
  },
- "updated_at": "2026-12-31T01:19+05:30"
+ "updated_at": "2026-12-31T13:30+05:30"
 }
